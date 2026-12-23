@@ -1,0 +1,19 @@
+{
+  "name": "summer-reply",
+  "version": "1.0.0",
+  "private": true,
+  "description": "夏日回信 · 海风电台 FM 97.3",
+  "scripts": {
+    "format": "prettier --write src index.html checks/*.cjs README.md README.en.md CHANGELOG.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md LICENSE-SCOPE.md THIRD_PARTY_NOTICES.md RELEASE-NOTES.md docs/*.md governance/*.md",
+    "format:check": "prettier --check src index.html checks/*.cjs README.md README.en.md CHANGELOG.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md LICENSE-SCOPE.md THIRD_PARTY_NOTICES.md RELEASE-NOTES.md docs/*.md governance/*.md",
+    "test": "node --test checks/check-routes.cjs",
+    "test:browser": "node checks/check-browser.cjs"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.6.2"
+  }
+}

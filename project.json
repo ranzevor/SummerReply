@@ -1,0 +1,12 @@
+{
+  "name": "SummerReply",
+  "display_name": "夏日回信",
+  "version": "v1.0.0",
+  "repository": "ranzevor/SummerReply",
+  "maintainer": "匀跃 Ranzevor",
+  "primary_language": "zh-Hans",
+  "runtime": "Web",
+  "software_license": "Apache-2.0",
+  "standards_release": "v0.4.1",
+  "standards_source_sha256": "e48f649945bbedc3d9e044af0e321ddd151c3d5809302aeba2164454100c0fcc"
+}

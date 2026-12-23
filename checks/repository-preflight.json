@@ -1,0 +1,42 @@
+{
+  "schema_version": "standards-software-repository/1",
+  "id": "summer-reply-v1-0-0",
+  "profile_state": "defined",
+  "example_only": false,
+  "operation_authorized": false,
+  "repository": {
+    "visibility": "public",
+    "distribution": "open-source",
+    "collaboration": "contributions",
+    "maintenance": "active",
+    "release": "not-published",
+    "maintainer": "匀跃 Ranzevor",
+    "final_identity": null
+  },
+  "files": {
+    "readme": "README.md",
+    "license": "LICENSE",
+    "rights": "THIRD_PARTY_NOTICES.md",
+    "contributing": "CONTRIBUTING.md",
+    "security": "SECURITY.md",
+    "pull_request_template": ".github/pull_request_template.md",
+    "issue_templates": [
+      ".github/ISSUE_TEMPLATE/defect.md",
+      ".github/ISSUE_TEMPLATE/proposal.md"
+    ],
+    "platform_controls": "governance/platform-controls.md",
+    "workflows": [
+      ".github/workflows/governance-metadata.yml",
+      ".github/workflows/quality.yml"
+    ]
+  },
+  "quick_start": {
+    "commands": [
+      "python Radio.py"
+    ]
+  },
+  "evidence_exclusions": [
+    "evidence/local-runtime/",
+    "evidence/local-validation/"
+  ]
+}

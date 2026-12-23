@@ -1,0 +1,153 @@
+{
+  "version": "v1.0.0",
+  "scope": "源码/发行包实际分发组件、开发依赖和 WebLLM 已定位的嵌入组件；不含用户可选安装的模型、服务及未能定位的编译器内部关系。",
+  "format": "项目组件清单 JSON",
+  "distributed": [
+    {
+      "id": "webllm",
+      "name": "@mlc-ai/web-llm",
+      "version": "0.2.89",
+      "license": "Apache-2.0",
+      "distributed_path": "engine/webllm.js",
+      "sha256": "afe1dda1fa4642d257f2074fa96f558d2902f7ff5f168debc2023aa4a42b4303",
+      "notices": [
+        "engine/WebLLM.txt"
+      ]
+    },
+    {
+      "id": "loglevel",
+      "name": "loglevel",
+      "version": "1.9.2",
+      "license": "MIT",
+      "distributed_path": "engine/webllm.js",
+      "sha256": "afe1dda1fa4642d257f2074fa96f558d2902f7ff5f168debc2023aa4a42b4303",
+      "notices": [
+        "engine/licenses/loglevel-LICENSE-MIT.txt"
+      ]
+    },
+    {
+      "id": "tslib",
+      "name": "tslib",
+      "version": "2.8.1",
+      "license": "0BSD",
+      "distributed_path": "engine/webllm.js",
+      "sha256": "afe1dda1fa4642d257f2074fa96f558d2902f7ff5f168debc2023aa4a42b4303",
+      "notices": [
+        "engine/licenses/tslib-LICENSE.txt",
+        "engine/licenses/tslib-CopyrightNotice.txt"
+      ]
+    },
+    {
+      "id": "tvm-runtime",
+      "name": "@mlc-ai/web-runtime",
+      "version": "0.28.0-dev2",
+      "license": "Apache-2.0",
+      "distributed_path": "engine/webllm.js",
+      "sha256": "afe1dda1fa4642d257f2074fa96f558d2902f7ff5f168debc2023aa4a42b4303",
+      "notices": [
+        "engine/licenses/Apache-2.0.txt",
+        "engine/licenses/apache-tvm-NOTICE.txt"
+      ]
+    },
+    {
+      "id": "xgrammar",
+      "name": "@mlc-ai/web-xgrammar",
+      "version": "0.1.27",
+      "license": "Apache-2.0",
+      "distributed_path": "engine/webllm.js",
+      "sha256": "afe1dda1fa4642d257f2074fa96f558d2902f7ff5f168debc2023aa4a42b4303",
+      "notices": [
+        "engine/licenses/Apache-2.0.txt",
+        "engine/licenses/xgrammar-NOTICE.txt"
+      ]
+    },
+    {
+      "id": "tokenizers",
+      "name": "@mlc-ai/web-tokenizers",
+      "version": "0.1.6",
+      "license": "Apache-2.0",
+      "distributed_path": "engine/webllm.js",
+      "sha256": "afe1dda1fa4642d257f2074fa96f558d2902f7ff5f168debc2023aa4a42b4303",
+      "notices": [
+        "engine/licenses/Apache-2.0.txt",
+        "engine/licenses/tokenizers-wasm/CRATES-PROVENANCE.json"
+      ]
+    },
+    {
+      "id": "font",
+      "name": "Ma Shan Zheng",
+      "version": "NOASSERTION",
+      "license": "OFL-1.1",
+      "distributed_path": "type/ink.ttf",
+      "sha256": "5af3aaa12a4bfbcd3a72c6406b9277d904dcbc95807d3df2c3bfe21bf9c415ef",
+      "notices": [
+        "type/OFL.txt"
+      ]
+    },
+    {
+      "id": "standards-gate",
+      "name": "Standards governance gate",
+      "version": "v0.4.1",
+      "license": "Apache-2.0",
+      "distributed_path": ".github/scripts/governance_gate.cjs",
+      "sha256": "24a0c62c58e88c2769467c4db5bf318dd3cd12577f4cefb62335279b3cec3c57",
+      "notices": [
+        "LICENSES/Apache-2.0.txt"
+      ]
+    },
+    {
+      "id": "commonmark",
+      "name": "CommonMark.js",
+      "version": "0.29.2",
+      "license": "BSD-3-Clause",
+      "distributed_path": ".github/scripts/vendor/commonmark-0.29.2.min.cjs",
+      "sha256": "3abb56c7de862923faa56ddbb30c966529e1b89d0dbb50e4300554af0818e1c8",
+      "notices": [
+        "LICENSES/CommonMark-0.29.2.txt"
+      ]
+    }
+  ],
+  "embedded_provenance": "engine/licenses/tokenizers-wasm/CRATES-PROVENANCE.json",
+  "build_inputs": "engine/WebLLM-build.md",
+  "development_dependencies": [
+    {
+      "name": "fsevents",
+      "version": "2.3.2",
+      "source": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz",
+      "integrity": "sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==",
+      "license": "MIT"
+    },
+    {
+      "name": "playwright",
+      "version": "1.62.1",
+      "source": "https://registry.npmjs.org/playwright/-/playwright-1.62.1.tgz",
+      "integrity": "sha512-0M+L3LAD8/nm554LOla9Ayx0j0tmFZ0FBcoQ7F1VuVHpM/XpiC8RcDzBQB8W5+hA8L22THxELzeF+2WcUzvcLg==",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "playwright-core",
+      "version": "1.62.1",
+      "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.62.1.tgz",
+      "integrity": "sha512-wPYSwEBJY9GHraISXqyqtx0na0LpO3XEX7jNDhntbex7tzUS7kLnZsOlFruFJB4Hi/rhDMjXGqHewDZ68nYZVw==",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "prettier",
+      "version": "3.6.2",
+      "source": "https://registry.npmjs.org/prettier/-/prettier-3.6.2.tgz",
+      "integrity": "sha512-I7AIg5boAr5R0FFtJ6rCfD+LFsWHp81dolrFD8S79U9tb8Az2nGrJncnMSnys+bpQJfRUzqs9hnA81OAA3hCuQ==",
+      "license": "MIT"
+    }
+  ],
+  "optional_external": [
+    "WebLLM 模型权重",
+    "Ollama",
+    "OpenRouter/兼容 API",
+    "Kokoro",
+    "FeiyuVoice"
+  ],
+  "python_dependency_locks": [
+    "requirements-dev.txt",
+    "requirements-kokoro.txt"
+  ]
+}

@@ -1,0 +1,625 @@
+#creditsBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+}
+#creditsBtn button {
+  min-height: 34px;
+  font-size: 14px;
+  box-shadow: 0 2px 12px #0b436520;
+}
+#creditsBtn button.invite {
+  background: linear-gradient(110deg, #154d83, #007da2);
+  color: #fff;
+  padding: 0.48em 1.25em;
+  border: 1px solid #ffffffc4;
+}
+#creditsBtn button.invite:hover {
+  background: #086da2;
+}
+#talkCtl {
+  position: absolute;
+  right: 4%;
+  top: 0;
+  transform: translateY(-59%);
+  display: flex;
+  gap: 6px;
+}
+#talkCtl button,
+.idea,
+.smallTalk,
+.swapSong {
+  color: #12658f;
+  background: #f8fdff;
+  border-radius: 99px;
+  padding: 0.32em 0.9em;
+  font-size: 14px;
+  border: 1px solid #b8dce8;
+  box-shadow: 0 2px 5px #19588113;
+}
+#talkCtl button:hover,
+.idea:hover,
+.smallTalk:hover,
+.swapSong:hover {
+  color: white;
+  background: var(--ocean);
+}
+.nightIntro,
+.djNav,
+.micLine,
+.sendBox,
+#callStatus {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.nightIntro {
+  justify-content: space-between;
+  color: var(--muted);
+  margin-bottom: 1em;
+}
+#overlay .nightRoom {
+  padding: 0;
+  width: min(1030px, 95vw);
+  height: min(700px, 88dvh);
+  overflow: hidden;
+}
+.callBox {
+  display: grid;
+  grid-template-columns: 39% minmax(0, 1fr);
+  height: 100%;
+  background: linear-gradient(145deg, #dfedf9, #fff 94%);
+}
+.dj {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(118deg, #14355514, #0027455e),
+    url(../../art/bg5.webp) center/cover;
+}
+.dj:before,
+.dj:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.dj:before {
+  backdrop-filter: blur(4px);
+  background: linear-gradient(165deg, color-mix(in srgb, var(--tint), transparent 69%), #0b30553d);
+}
+.dj:after {
+  z-index: 1;
+  background: linear-gradient(0deg, #0d274bee 0%, #183e6b96 14%, transparent 35%);
+}
+.dj img {
+  width: 112%;
+  height: 96%;
+  position: absolute;
+  left: -6%;
+  bottom: 0;
+  object-fit: cover;
+  object-position: 50% 0;
+  filter: drop-shadow(1px 0 12px #05213a59);
+}
+.dj > div {
+  position: absolute;
+  bottom: 6%;
+  left: 8%;
+  z-index: 2;
+  display: grid;
+  color: white;
+  text-shadow: 0 2px 6px #15284c;
+  letter-spacing: 0.065em;
+}
+.dj b {
+  font:
+    italic 700 clamp(26px, 3.4vw, 44px) / 1.44 Georgia,
+    var(--serif);
+}
+.dj span {
+  font-size: 14px;
+  font-weight: bold;
+}
+.callColumn,
+.call {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.callColumn {
+  padding: clamp(14px, 2vw, 29px);
+  padding-bottom: 12px;
+  overflow: hidden;
+}
+.djNav {
+  margin-bottom: 16px;
+}
+.djNav .round,
+.utterance .round {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  font-size: 13px;
+  box-shadow: none;
+  background: #fff;
+  color: #296383;
+}
+.djNav .round:hover,
+.utterance .round:hover {
+  background: #1c7aaf;
+  color: white;
+}
+.djNav .chip {
+  flex: none;
+  min-height: 36px;
+  background: #fff;
+  font-size: 14px;
+  padding: 0.47em 1em;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.djNav .modelName {
+  min-width: 0;
+  flex: 0 1 auto;
+  justify-content: left;
+  margin-right: auto;
+  background: #d8edf7;
+  color: #165884;
+}
+.call {
+  flex: 1;
+  gap: 9px;
+}
+.micLine {
+  color: #245878;
+  flex: none;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #c7dfed;
+}
+.micLine .eq {
+  color: #fc746b;
+}
+.micLine span {
+  margin-left: auto;
+  color: #537891;
+  font-size: 13px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.stream {
+  min-height: 60px;
+  flex: 1;
+  overflow: auto;
+  scrollbar-color: #acccda transparent;
+  scrollbar-width: thin;
+  padding: 0 4px 10px;
+  overscroll-behavior: contain;
+  user-select: text;
+}
+.callDate {
+  font: 500 12px/2.4 sans-serif;
+  letter-spacing: 0.05em;
+  color: #617e92;
+  text-align: center;
+  margin: 4px auto 10px;
+}
+.utterance {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+  margin: 0.69em 0;
+  animation: enter 0.2s both;
+}
+.utterance span {
+  max-width: 82%;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: left;
+  border-radius: 17px 17px 17px 4px;
+  box-shadow: 1px 3px 9px #07446f0c;
+  background: white;
+  padding: 0.62em 1em;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+.utterance .round {
+  width: 27px;
+  height: 27px;
+  background: transparent;
+}
+.fromMe {
+  justify-content: flex-end;
+}
+.fromMe span {
+  background: linear-gradient(100deg, #166497, #0679a5);
+  border-radius: 17px 17px 4px 17px;
+  color: white;
+}
+.startTalk {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.idea,
+.smallTalk,
+.swapSong {
+  box-shadow: none;
+  font-size: 13px;
+  min-height: 31px;
+  white-space: normal;
+}
+.smallTalk,
+.swapSong {
+  white-space: nowrap;
+}
+.startTalk:empty {
+  display: none;
+}
+.sendBox {
+  padding: 7px;
+  background: white;
+  border: 1px solid #badbea;
+  border-radius: 17px;
+  box-shadow: 0 3px 13px #2d69900c;
+}
+.sendBox:focus-within {
+  border-color: #3b9dc5;
+}
+.sendBox textarea {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 16px;
+  resize: none;
+  border: 0;
+  background: none;
+  padding: 5px 8px;
+  color: var(--ink);
+  outline: 0;
+  user-select: text;
+}
+.sendBox .solid {
+  padding: 0.6em 1em;
+  background: #126c9d;
+  border-radius: 12px;
+}
+#callStatus {
+  justify-content: space-between;
+  color: #56728d;
+  font-size: 12px;
+  line-height: 1.5;
+}
+#callStatus span {
+  overflow-wrap: anywhere;
+}
+.tuneField {
+  display: block;
+  color: #234f74;
+  margin: 0.74em auto;
+}
+.tuneField select,
+.tuneField input {
+  font: inherit;
+  display: block;
+  margin-top: 0.3em;
+  min-width: 0;
+  width: 100%;
+  color: #184663;
+  border: 1px solid #b8d9ea;
+  padding: 0.57em 0.78em;
+  background: white;
+  border-radius: 10px;
+}
+.err {
+  color: #ae382a;
+}
+#tError:not(:empty) {
+  margin-top: 1em;
+  font-size: 14px;
+}
+.unload {
+  margin-top: 14px;
+}
+.resultrow.music .chip {
+  flex: 1;
+  width: auto;
+}
+.swapSong {
+  flex: none;
+}
+#callStatus .smallTalk {
+  min-height: 28px;
+  font-size: 12px;
+  padding: 0.2em 0.68em;
+}
+#overlay .offline .solid {
+  font-size: 15px;
+}
+@media (max-width: 790px) {
+  .callBox {
+    grid-template-columns: 33% minmax(0, 1fr);
+  }
+  .djNav {
+    gap: 6px;
+  }
+  .djNav .chip {
+    font-size: 13px;
+    padding: 0.4em 0.78em;
+  }
+  .idea {
+    font-size: 12px;
+  }
+  .dj > div {
+    left: 6%;
+  }
+  .dj span {
+    font-size: 12px;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  #creditsBtn {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: 1.1%;
+    gap: 0.55em;
+  }
+  #creditsBtn button,
+  #creditsBtn button.invite {
+    font-size: clamp(11px, 1.65dvh, 15px);
+    min-height: 4dvh;
+    padding: 0.34em 1.1em;
+  }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  #overlay .nightRoom {
+    height: 93dvh;
+    max-height: 94dvh;
+  }
+  .callBox {
+    display: flex;
+    flex-direction: column;
+  }
+  .callColumn {
+    flex: 1;
+    padding: 10px 12px;
+    overflow-y: auto;
+  }
+  .dj {
+    height: clamp(68px, 19dvh, 150px);
+    flex: none;
+    background-position: center 48%;
+  }
+  .dj img {
+    width: 58%;
+    height: 230%;
+    object-fit: contain;
+    top: -17%;
+    left: -5%;
+  }
+  .dj > div {
+    left: 48%;
+    bottom: 20%;
+    letter-spacing: 0;
+  }
+  .dj b {
+    font-size: 23px;
+  }
+  .dj span {
+    font-size: 11px;
+  }
+  .dj:after {
+    background: linear-gradient(90deg, transparent 28%, #03274e8c 55%, #0a345a96);
+  }
+  .micLine {
+    padding-bottom: 5px;
+    font-size: 13px;
+  }
+  .micLine span {
+    font-size: 11px;
+  }
+  .djNav {
+    margin-bottom: 8px;
+  }
+  .djNav .chip {
+    min-height: 32px;
+  }
+  .djNav .round {
+    width: 30px;
+    height: 30px;
+  }
+  .call {
+    gap: 6px;
+  }
+  .utterance span {
+    font-size: 15px;
+  }
+  .sendBox .solid {
+    font-size: 14px;
+    padding: 0 0.8em;
+  }
+  .sendBox {
+    padding: 4px;
+    gap: 4px;
+  }
+  .sendBox textarea {
+    line-height: 1.4;
+  }
+  .nightIntro {
+    font-size: 13px;
+  }
+  .nightIntro .chip {
+    font-size: 12px;
+  }
+  .callDate {
+    margin: 0;
+    font-size: 11px;
+  }
+  #talkCtl {
+    right: 2%;
+    gap: 3px;
+  }
+  #talkCtl button {
+    font-size: 12px;
+    padding: 0.42em 0.74em;
+    gap: 0.24em;
+  }
+  #speaker {
+    min-width: 0;
+    padding: 0.35em 0.92em;
+    max-width: 50%;
+    white-space: normal;
+    font-size: 14px;
+  }
+  #speaker > span {
+    gap: 0.3em;
+  }
+  #speaker .eq {
+    display: none;
+  }
+  .swapSong {
+    font-size: 12px;
+    padding: 0.26em 0.55em;
+  }
+  .resultrow.music {
+    gap: 5px;
+  }
+}
+@media (max-height: 540px) {
+  #overlay .nightRoom {
+    max-height: 97dvh;
+    height: 97dvh;
+  }
+  .callColumn {
+    padding: 7px 10px;
+    overflow-y: auto;
+  }
+  .djNav {
+    margin-bottom: 3px;
+  }
+  .djNav .round,
+  .djNav .chip {
+    min-height: 26px;
+    height: 28px;
+    font-size: 12px;
+  }
+  .micLine,
+  .callDate {
+    display: none;
+  }
+  .call {
+    gap: 5px;
+  }
+  .utterance span {
+    font-size: 14px;
+    padding: 0.45em 0.87em;
+  }
+  .utterance {
+    margin: 4px 0;
+  }
+  .stream {
+    padding: 0;
+  }
+  .sendBox textarea {
+    height: 35px;
+    line-height: 1.3;
+    font-size: 15px;
+  }
+  .sendBox {
+    padding: 2px 5px;
+  }
+  .sendBox .solid,
+  .idea,
+  #callStatus .smallTalk {
+    min-height: 25px;
+    font-size: 12px;
+    padding: 0.3em 0.68em;
+  }
+  #callStatus {
+    font-size: 11px;
+  }
+  #talkCtl button {
+    font-size: 12px;
+    padding: 0.22em 0.8em;
+  }
+  #creditsBtn button,
+  #creditsBtn button.invite {
+    min-height: 26px;
+    font-size: 11px;
+    padding: 0.25em 0.8em;
+  }
+  .dj span {
+    font-size: 11px;
+  }
+  .dj b {
+    font-size: 22px;
+  }
+}
+@media (max-width: 360px) {
+  #talkCtl button .ico {
+    display: none;
+  }
+  .djNav .ico {
+    width: 15px;
+  }
+  .djNav .chip {
+    padding: 0.36em 0.6em;
+  }
+  .djNav .chip:first-child .ico {
+    display: none;
+  }
+}
+
+.kit {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 17px 0 9px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.kit .chip,
+.notes .kit .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  margin: 0;
+  min-height: 35px;
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 0.58em 1em;
+}
+.kit a:hover {
+  color: white;
+  background: var(--ocean);
+}
+#briefText {
+  display: block;
+  width: 100%;
+  height: clamp(116px, 28vh, 255px);
+  resize: vertical;
+  line-height: 1.65;
+  font-size: 16px;
+  font-family: Georgia, serif;
+  color: var(--ink);
+  padding: 12px 16px;
+  border: 1px solid #b4daea;
+  border-radius: 12px;
+  user-select: text;
+  margin: 16px auto;
+  overscroll-behavior: contain;
+}
+@media (max-width: 580px) {
+  .kit .chip,
+  .notes .kit .chip {
+    font-size: 12px;
+    padding: 0.6em 0.8em;
+  }
+  #briefChoice {
+    font-size: 14px;
+  }
+}

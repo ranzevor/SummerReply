@@ -1,0 +1,25 @@
+# Registry digests identify the exact UTF-8/LF source bytes on every checkout.
+* text=auto eol=lf
+
+# Binary artifacts must never undergo newline conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+
+*.webp binary
+*.mp3 binary
+*.wav binary
+*.ttf binary
+*.woff2 binary
+
+# Preserve upstream bytes, including CRLF in original license notices.
+engine/webllm.js -text
+engine/licenses/** -text
+engine/*.txt -text
+type/OFL.txt -text
+LICENSES/** -text
+.github/scripts/vendor/** -text

@@ -1,0 +1,114 @@
+name: SummerReply quality
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SOURCE_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  consumer:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.SOURCE_COMMIT }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: python -m pip install --disable-pip-version-check --require-hashes -r requirements-dev.txt
+      - run: python -m pip install --disable-pip-version-check --require-hashes -r requirements-kokoro.txt
+      - run: python -X utf8 -B checks/check-kokoro.py
+      - run: npm run format:check
+      - run: python -m ruff check Radio.py Feiyu.py src/local checks
+      - run: python -m ruff format --check Radio.py Feiyu.py src/local checks
+      - run: npm test
+      - run: python -X utf8 -B checks/check-feiyu.py
+      - run: python -X utf8 -B checks/check-radio.py
+      - run: python -X utf8 -B checks/check-release.py
+      - run: python -X utf8 -B checks/check-standards.py --download
+
+  validate:
+    name: validate
+    needs: [consumer]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require successful Ubuntu and Windows consumers
+        env:
+          CONSUMER_RESULT: ${{ needs.consumer.result }}
+        shell: bash
+        run: |
+          if [[ "$CONSUMER_RESULT" != success ]]; then
+            exit 1
+          fi
+
+  verify:
+    name: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.SOURCE_COMMIT }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: python -X utf8 -B checks/build-release.py
+      - name: Verify the tracked manifest matches the build
+        run: git diff --exit-code -- FILE-MANIFEST.json
+      - run: npm run test:browser -- --root . --report ../browser-report.json
+      - run: npm run test:browser -- --engine firefox --root . --report ../browser-firefox.json
+      - run: npm run test:browser -- --engine webkit --root . --report ../browser-webkit.json
+      - run: node checks/check-readme.cjs
+        env:
+          README_EVIDENCE: ${{ runner.temp }}/readme-visual
+      - name: Collect this run's verified candidate
+        shell: python
+        run: |
+          import hashlib, json, os, pathlib, shutil, sys, zlib
+          temp = pathlib.Path(os.environ["RUNNER_TEMP"]) / "summer-release"
+          temp.mkdir()
+          version = json.loads(pathlib.Path("project.json").read_text(encoding="utf-8"))["version"]
+          archive = pathlib.Path("..") / f"SummerReply-{version}.zip"
+          shutil.copy2(archive, temp / archive.name)
+          with archive.open("rb") as stream:
+              digest = hashlib.file_digest(stream, "sha256").hexdigest()
+          (temp / (archive.name + ".sha256")).write_text(f"{digest}  {archive.name}\n", encoding="utf-8")
+          for name in ("browser-report.json", "browser-firefox.json", "browser-webkit.json"):
+              shutil.copy2(pathlib.Path("..") / name, temp / name)
+          shutil.copytree(pathlib.Path(os.environ["RUNNER_TEMP"]) / "readme-visual", temp / "readme-visual")
+          report = {"source_commit": os.environ["SOURCE_COMMIT"], "version": version, "zip_sha256": digest, "bytes": archive.stat().st_size, "python": sys.version, "zlib": zlib.ZLIB_RUNTIME_VERSION}
+          (temp / "BUILD-REPORT.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+      - name: Preserve verified ZIP and browser evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: summer-reply-candidate-${{ env.SOURCE_COMMIT }}
+          path: ${{ runner.temp }}/summer-release/
+          if-no-files-found: error
+          retention-days: 7

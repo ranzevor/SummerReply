@@ -1,0 +1,64 @@
+{
+  "badge_protocol": "shields-static/1",
+  "badges": [
+    {
+      "id": "software",
+      "kind": "license",
+      "object": "Software",
+      "claim": "Apache-2.0",
+      "url": "https://img.shields.io/badge/Software-Apache--2.0-blue",
+      "color": "blue",
+      "target": "LICENSE-SCOPE.md",
+      "evidence": {
+        "path": "project.json",
+        "mode": "json-field",
+        "field": "software_license"
+      }
+    },
+    {
+      "id": "version",
+      "kind": "version",
+      "object": "Version",
+      "claim": "v1.0.0",
+      "url": "https://img.shields.io/badge/Version-v1.0.0-blue",
+      "color": "blue",
+      "target": "CHANGELOG.md",
+      "evidence": {
+        "path": "project.json",
+        "mode": "json-field",
+        "field": "version"
+      }
+    },
+    {
+      "id": "platform",
+      "kind": "technology",
+      "object": "Platform",
+      "claim": "Web",
+      "url": "https://img.shields.io/badge/Platform-Web-2ea44f",
+      "color": "2ea44f",
+      "target": "docs/USER-GUIDE.md",
+      "evidence": {
+        "path": "project.json",
+        "mode": "json-field",
+        "field": "runtime"
+      }
+    }
+  ],
+  "cover": {
+    "path": "art/title.webp",
+    "sha256": "7c4108b0b39487d1859c802653a528abe2259e0d8c2c24e6cdee1908a172671c"
+  },
+  "languages": {
+    "zh-Hans": {
+      "path": "README.md",
+      "sha256": "cc09dba86d481dd578143a60ca87e30d801800a521c7ced46dc0bbce688dec2b",
+      "authority": true
+    },
+    "en": {
+      "path": "README.en.md",
+      "sha256": "7baef560c18df8b2e9040864700a7f280d3b639be64b3a5fa5ec2eeda3cc4a24",
+      "authority": false,
+      "coverage": "full-entry"
+    }
+  }
+}

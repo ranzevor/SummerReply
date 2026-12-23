@@ -1,0 +1,582 @@
+{
+  "evidence_scope": "Exact version paths embedded in the npm web-tokenizers 0.1.6 single-file WASM, not a complete dependency-closure claim. Only original LICENSE/COPYRIGHT/NOTICE texts were materialized. Archive SHA-256 matched the official sparse registry record.",
+  "source_wasm_sha256": "f261cfa549b857d50c67d052be66814beefce2ec17fdc96370a051a03ad66665",
+  "crates": [
+    {
+      "name": "aho-corasick",
+      "version": "1.1.3",
+      "declared_license": "Unlicense OR MIT",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/aho-corasick/aho-corasick-1.1.3.crate",
+      "index": "https://index.crates.io/ah/o-/aho-corasick",
+      "archive_sha256": "8e60d3430d3a69478ad0993f19238d2df97c507009a52b3c10addcd7f6bcb916",
+      "repository": "https://github.com/BurntSushi/aho-corasick",
+      "notices": [
+        {
+          "source_path": "COPYING",
+          "artifact": "aho-corasick-1.1.3/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+          "bytes": 126
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "aho-corasick-1.1.3/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+          "bytes": 1081
+        },
+        {
+          "source_path": "UNLICENSE",
+          "artifact": "aho-corasick-1.1.3/UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+          "bytes": 1211
+        }
+      ]
+    },
+    {
+      "name": "base64",
+      "version": "0.13.1",
+      "declared_license": "MIT/Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/base64/base64-0.13.1.crate",
+      "index": "https://index.crates.io/ba/se/base64",
+      "archive_sha256": "9e1b586273c5702936fe7b7d6896644d8be71e6314cfe09d3167c95f712589e8",
+      "repository": "https://github.com/marshallpierce/rust-base64",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "base64-0.13.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "base64-0.13.1/LICENSE-MIT",
+          "sha256": "0dd882e53de11566d50f8e8e2d5a651bcf3fabee4987d70f306233cf39094ba7",
+          "bytes": 1076
+        }
+      ]
+    },
+    {
+      "name": "crossbeam-deque",
+      "version": "0.8.5",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/crossbeam-deque/crossbeam-deque-0.8.5.crate",
+      "index": "https://index.crates.io/cr/os/crossbeam-deque",
+      "archive_sha256": "613f8cc01fe9cf1a3eb3d7f488fd2fa8388403e97039e2f73692932e291a770d",
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "crossbeam-deque-0.8.5/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "crossbeam-deque-0.8.5/LICENSE-MIT",
+          "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+          "bytes": 1099
+        }
+      ]
+    },
+    {
+      "name": "crossbeam-epoch",
+      "version": "0.9.18",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/crossbeam-epoch/crossbeam-epoch-0.9.18.crate",
+      "index": "https://index.crates.io/cr/os/crossbeam-epoch",
+      "archive_sha256": "5b82ac4a3c2ca9c3460964f020e1402edd5753411d7737aa39c3714ad1b5420e",
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "crossbeam-epoch-0.9.18/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "crossbeam-epoch-0.9.18/LICENSE-MIT",
+          "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+          "bytes": 1099
+        }
+      ]
+    },
+    {
+      "name": "lazy_static",
+      "version": "1.5.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/lazy_static/lazy_static-1.5.0.crate",
+      "index": "https://index.crates.io/la/zy/lazy_static",
+      "archive_sha256": "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe",
+      "repository": "https://github.com/rust-lang-nursery/lazy-static.rs",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "lazy_static-1.5.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "lazy_static-1.5.0/LICENSE-MIT",
+          "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "log",
+      "version": "0.4.22",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/log/log-0.4.22.crate",
+      "index": "https://index.crates.io/3/l/log",
+      "archive_sha256": "a7a70ba024b9dc04c27ea2f0c0548feb474ec5c54bba33a7f72f873a39d07b24",
+      "repository": "https://github.com/rust-lang/log",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "log-0.4.22/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "log-0.4.22/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "memchr",
+      "version": "2.7.4",
+      "declared_license": "Unlicense OR MIT",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/memchr/memchr-2.7.4.crate",
+      "index": "https://index.crates.io/me/mc/memchr",
+      "archive_sha256": "78ca9ab1a0babb1e7d5695e3530886289c18cf2f87ec19a575a0abdce112e3a3",
+      "repository": "https://github.com/BurntSushi/memchr",
+      "notices": [
+        {
+          "source_path": "COPYING",
+          "artifact": "memchr-2.7.4/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+          "bytes": 126
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "memchr-2.7.4/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+          "bytes": 1081
+        },
+        {
+          "source_path": "UNLICENSE",
+          "artifact": "memchr-2.7.4/UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+          "bytes": 1211
+        }
+      ]
+    },
+    {
+      "name": "once_cell",
+      "version": "1.19.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/once_cell/once_cell-1.19.0.crate",
+      "index": "https://index.crates.io/on/ce/once_cell",
+      "archive_sha256": "3fdb12b2476b595f9358c5161aa467c2438859caa136dec86c26fdd2efe17b92",
+      "repository": "https://github.com/matklad/once_cell",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "once_cell-1.19.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "once_cell-1.19.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "bytes": 1023
+        }
+      ]
+    },
+    {
+      "name": "onig",
+      "version": "6.4.0",
+      "declared_license": "MIT",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/onig/onig-6.4.0.crate",
+      "index": "https://index.crates.io/on/ig/onig",
+      "archive_sha256": "8c4b31c8722ad9171c6d77d3557db078cab2bd50afcc9d09c8b315c59df8ca4f",
+      "repository": "http://github.com/iwillspeak/rust-onig",
+      "notices": [
+        {
+          "source_path": "LICENSE.md",
+          "artifact": "onig-6.4.0/LICENSE.md",
+          "sha256": "e9c1238c5beb73c6cc130160418968058b21d486a7a445f0ceff27d51fbfdc44",
+          "bytes": 1456
+        }
+      ]
+    },
+    {
+      "name": "rand",
+      "version": "0.8.5",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/rand/rand-0.8.5.crate",
+      "index": "https://index.crates.io/ra/nd/rand",
+      "archive_sha256": "34af8d1a0e25924bc5b7c43c079c942339d8f0a8b57c39049bef581b46327404",
+      "repository": "https://github.com/rust-random/rand",
+      "notices": [
+        {
+          "source_path": "COPYRIGHT",
+          "artifact": "rand-0.8.5/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5",
+          "bytes": 569
+        },
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "rand-0.8.5/LICENSE-APACHE",
+          "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab",
+          "bytes": 9724
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "rand-0.8.5/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b",
+          "bytes": 1117
+        }
+      ]
+    },
+    {
+      "name": "rand_chacha",
+      "version": "0.3.1",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/rand_chacha/rand_chacha-0.3.1.crate",
+      "index": "https://index.crates.io/ra/nd/rand_chacha",
+      "archive_sha256": "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88",
+      "repository": "https://github.com/rust-random/rand",
+      "notices": [
+        {
+          "source_path": "COPYRIGHT",
+          "artifact": "rand_chacha-0.3.1/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5",
+          "bytes": 569
+        },
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "rand_chacha-0.3.1/LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf",
+          "bytes": 10849
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "rand_chacha-0.3.1/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b",
+          "bytes": 1117
+        }
+      ]
+    },
+    {
+      "name": "rayon",
+      "version": "1.10.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/rayon/rayon-1.10.0.crate",
+      "index": "https://index.crates.io/ra/yo/rayon",
+      "archive_sha256": "b418a60154510ca1a002a752ca9714984e21e4241e804d32555251faf8b78ffa",
+      "repository": "https://github.com/rayon-rs/rayon",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "rayon-1.10.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "rayon-1.10.0/LICENSE-MIT",
+          "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "rayon-core",
+      "version": "1.12.1",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/rayon-core/rayon-core-1.12.1.crate",
+      "index": "https://index.crates.io/ra/yo/rayon-core",
+      "archive_sha256": "1465873a3dfdaa8ae7cb14b4383657caab0b3e8a0aa9ae8e04b044854c8dfce2",
+      "repository": "https://github.com/rayon-rs/rayon",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "rayon-core-1.12.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "rayon-core-1.12.1/LICENSE-MIT",
+          "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "regex",
+      "version": "1.10.5",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/regex/regex-1.10.5.crate",
+      "index": "https://index.crates.io/re/ge/regex",
+      "archive_sha256": "b91213439dad192326a0d7c6ee3955910425f441d7038e0d6933b0aec5c4517f",
+      "repository": "https://github.com/rust-lang/regex",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "regex-1.10.5/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "regex-1.10.5/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "regex-automata",
+      "version": "0.4.7",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/regex-automata/regex-automata-0.4.7.crate",
+      "index": "https://index.crates.io/re/ge/regex-automata",
+      "archive_sha256": "38caf58cc5ef2fed281f89292ef23f6365465ed9a41b7a7754eb4e26496c92df",
+      "repository": "https://github.com/rust-lang/regex/tree/master/regex-automata",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "regex-automata-0.4.7/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "regex-automata-0.4.7/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "regex-syntax",
+      "version": "0.8.4",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/regex-syntax/regex-syntax-0.8.4.crate",
+      "index": "https://index.crates.io/re/ge/regex-syntax",
+      "archive_sha256": "7a66a03ae7c801facd77a29370b4faec201768915ac14a721ba36f20bc9c209b",
+      "repository": "https://github.com/rust-lang/regex/tree/master/regex-syntax",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "regex-syntax-0.8.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "regex-syntax-0.8.4/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+          "bytes": 1071
+        },
+        {
+          "source_path": "src/unicode_tables/LICENSE-UNICODE",
+          "artifact": "regex-syntax-0.8.4/src/unicode_tables/LICENSE-UNICODE",
+          "sha256": "74db5baf44a41b1000312c673544b3374e4198af5605c7f9080a402cec42cfa3",
+          "bytes": 2847
+        }
+      ]
+    },
+    {
+      "name": "serde",
+      "version": "1.0.204",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/serde/serde-1.0.204.crate",
+      "index": "https://index.crates.io/se/rd/serde",
+      "archive_sha256": "bc76f558e0cbb2a839d37354c575f1dc3fdc6546b5be373ba43d95f231bf7c12",
+      "repository": "https://github.com/serde-rs/serde",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "serde-1.0.204/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "bytes": 9723
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "serde-1.0.204/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "bytes": 1023
+        }
+      ]
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.121",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/serde_json/serde_json-1.0.121.crate",
+      "index": "https://index.crates.io/se/rd/serde_json",
+      "archive_sha256": "4ab380d7d9f22ef3f21ad3e6c1ebe8e4fc7a2000ccba2e4d71fc96f15b2cb609",
+      "repository": "https://github.com/serde-rs/json",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "serde_json-1.0.121/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "bytes": 9723
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "serde_json-1.0.121/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "bytes": 1023
+        }
+      ]
+    },
+    {
+      "name": "smallvec",
+      "version": "1.13.2",
+      "declared_license": "MIT OR Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/smallvec/smallvec-1.13.2.crate",
+      "index": "https://index.crates.io/sm/al/smallvec",
+      "archive_sha256": "3c5e1a9a646d36c3599cd173a41282daf47c44583ad367b8e6837255952e5c67",
+      "repository": "https://github.com/servo/rust-smallvec",
+      "notices": [
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "smallvec-1.13.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "smallvec-1.13.2/LICENSE-MIT",
+          "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9",
+          "bytes": 1072
+        }
+      ]
+    },
+    {
+      "name": "spm_precompiled",
+      "version": "0.1.4",
+      "declared_license": "Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/spm_precompiled/spm_precompiled-0.1.4.crate",
+      "index": "https://index.crates.io/sp/m_/spm_precompiled",
+      "archive_sha256": "5851699c4033c63636f7ea4cf7b7c1f1bf06d0cc03cfb42e711de5a5c46cf326",
+      "repository": "https://github.com/huggingface/spm_precompiled",
+      "notices": [
+        {
+          "source_path": "LICENSE",
+          "artifact": "spm_precompiled-0.1.4/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        }
+      ]
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.21.1",
+      "declared_license": "Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/tokenizers/tokenizers-0.21.1.crate",
+      "index": "https://index.crates.io/to/ke/tokenizers",
+      "archive_sha256": "3169b3195f925496c895caee7978a335d49218488ef22375267fba5a46a40bd7",
+      "repository": "https://github.com/huggingface/tokenizers",
+      "notices": [
+        {
+          "source_path": "LICENSE",
+          "artifact": "tokenizers-0.21.1/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        }
+      ]
+    },
+    {
+      "name": "unicode-normalization-alignments",
+      "version": "0.1.12",
+      "declared_license": "MIT/Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/unicode-normalization-alignments/unicode-normalization-alignments-0.1.12.crate",
+      "index": "https://index.crates.io/un/ic/unicode-normalization-alignments",
+      "archive_sha256": "43f613e4fa046e69818dd287fdc4bc78175ff20331479dab6e1b0f98d57062de",
+      "repository": "https://github.com/n1t0/unicode-normalization",
+      "notices": [
+        {
+          "source_path": "COPYRIGHT",
+          "artifact": "unicode-normalization-alignments-0.1.12/COPYRIGHT",
+          "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+          "bytes": 321
+        },
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "unicode-normalization-alignments-0.1.12/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "unicode-normalization-alignments-0.1.12/LICENSE-MIT",
+          "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+          "bytes": 1071
+        }
+      ]
+    },
+    {
+      "name": "unicode-segmentation",
+      "version": "1.11.0",
+      "declared_license": "MIT/Apache-2.0",
+      "declared_license_file": "",
+      "archive": "https://static.crates.io/crates/unicode-segmentation/unicode-segmentation-1.11.0.crate",
+      "index": "https://index.crates.io/un/ic/unicode-segmentation",
+      "archive_sha256": "d4c87d22b6e3f4a18d4d40ef354e97c90fcb14dd91d7dc0aa9d8a1172ebf7202",
+      "repository": "https://github.com/unicode-rs/unicode-segmentation",
+      "notices": [
+        {
+          "source_path": "COPYRIGHT",
+          "artifact": "unicode-segmentation-1.11.0/COPYRIGHT",
+          "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+          "bytes": 321
+        },
+        {
+          "source_path": "LICENSE-APACHE",
+          "artifact": "unicode-segmentation-1.11.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "bytes": 10847
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "artifact": "unicode-segmentation-1.11.0/LICENSE-MIT",
+          "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+          "bytes": 1071
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+node_modules/
+evidence/local-runtime/
+evidence/local-validation/
+
+# Optional local voice output and web release artifact
+feiyu/*.wav
+feiyu/active.js.tmp
+
+# Local build outputs and exported saves
+SummerReply-v*.zip
+SummerReply-v*.zip.sha256
+SummerReply-save.json
+.pytest_cache/
+.ruff_cache/
+playwright-report/
+test-results/

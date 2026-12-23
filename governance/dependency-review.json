@@ -1,0 +1,51 @@
+[
+  {
+    "from": "STD-L4-GAME-005::G-STATE-04",
+    "to": "STD-L4-DATABASE-014::§04",
+    "interface": "durability-recovery: 真实存储持久确认与故障等级",
+    "applicability": "not-triggered",
+    "reason": "真实保存由浏览器的 localStorage 和 IndexedDB 管理；项目不维护该专项的数据库持久化或持久确认层。"
+  },
+  {
+    "from": "STD-PG-001::PGF-03",
+    "to": "STD-L0-001::ARC-02",
+    "interface": "governance/stable-obligation-identity",
+    "applicability": "not-triggered",
+    "reason": "采用准确正式规范，不合并或拆分 Standards 规范本体。"
+  },
+  {
+    "from": "STD-PG-013::PGP-05",
+    "to": "STD-L4-SECURITY-001::§27",
+    "interface": "governance/authorized-vulnerability-verification",
+    "applicability": "not-triggered",
+    "reason": "当前没有需要复现或影响判定的实际安全报告；报告入口见 SECURITY.md。"
+  },
+  {
+    "from": "STD-PG-016::PGU-02",
+    "to": "STD-L4-DATABASE-003::§02",
+    "interface": "governance/database-migration-versus-release",
+    "applicability": "not-triggered",
+    "reason": "项目不管理数据库 schema、约束或存量数据；存档格式见架构与使用指南。"
+  },
+  {
+    "from": "STD-PG-016::PGU-03",
+    "to": "STD-L4-CLOUD-008::§43",
+    "interface": "governance/cloud-isolated-restore-drill",
+    "applicability": "not-triggered",
+    "reason": "发行包独立解压，存档支持导出和导入，不依赖云基础设施备份。"
+  },
+  {
+    "from": "STD-PG-016::PGU-03",
+    "to": "STD-L4-DATABASE-008::§48",
+    "interface": "governance/database-restore-evidence-layer",
+    "applicability": "not-triggered",
+    "reason": "恢复点为本地游戏文件与导出的存档，不存在项目管理的数据库。"
+  },
+  {
+    "from": "STD-PG-016::PGU-05",
+    "to": "STD-L4-DATABASE-008::§45",
+    "interface": "governance/restored-business-and-rights-state",
+    "applicability": "not-triggered",
+    "reason": "不执行数据库回退、重新接收业务流量或旧应用写入。"
+  }
+]

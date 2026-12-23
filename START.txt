@@ -1,0 +1,4 @@
+夏日回信｜海风电台 FM 97.3
+
+解压后打开 index.html 。
+游玩、存档及可选服务的完整说明：docs/USER-GUIDE.md

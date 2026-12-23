@@ -1,0 +1,5049 @@
+{
+  "schema_version": "1.0",
+  "id": "summer-reply-v1-0-0",
+  "example_only": false,
+  "operation_authorized": false,
+  "project": {
+    "id": "SummerReply",
+    "kind": "real-project"
+  },
+  "decision": {
+    "status": "adopted",
+    "actor": "匀跃 Ranzevor",
+    "authority_reference": "本项目公开采用声明：governance/ADOPTION.md",
+    "at": "2026-12-23T02:23:02+00:00"
+  },
+  "standards": [
+    {
+      "id": "STD-L0-001",
+      "version": "0.1.0",
+      "sha256": "b9415ceedd2a1a191864907925726dca0b50e3d5e386adadb896cba3a453879c",
+      "path": "standards/L0/001-体系架构与规范编制准则--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L1-001",
+      "version": "0.1.0",
+      "sha256": "66fae9c0e724e94e1cb5af712c69d46b9cf89c05f30ad45b9185411a5532e701",
+      "path": "standards/L1/001-全局治理补充规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L2-001",
+      "version": "0.1.0",
+      "sha256": "5d37ddb61044627cf628c7c412eff4ec97dacefea5120dc17775ab046e3b4f2f",
+      "path": "standards/L2/001-人类与-Agent-团队组织协作规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L3-001",
+      "version": "0.1.0",
+      "sha256": "cd1b13fa60abbb5b236404a9b9607376e44c3bbf12feddc5aaa80f02b92e2256",
+      "path": "standards/L3/001-通用工程规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-GAME-005",
+      "version": "0.1.0",
+      "sha256": "d8f01f5ecc30941b3930b72f03619f4404504ee1ca418ea904f502aaa201c7fa",
+      "path": "standards/L4/game/005-玩家输入、联网权威与存档结算技术规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-OPEN-SOURCE-001",
+      "version": "0.1.0",
+      "sha256": "1c4913ca2bd5f1e4ce20a4017737c7c46fefcc9f5d1296cbe7ee662cbadd0e65",
+      "path": "standards/L4/open-source/001-公共接口、发行安装与消费者兼容技术规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-OPEN-SOURCE-002",
+      "version": "0.1.0",
+      "sha256": "c2d48e72c4518f5e1eabe61cbc603e3ca1ba472381cf750998c876ce16bc4d93",
+      "path": "standards/L4/open-source/002-开源项目与公共技术生态领域通用基线--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-OPEN-SOURCE-003",
+      "version": "0.1.0",
+      "sha256": "c6986cd4ef8f83e4dca0f9e2fc8b4314b3a80638ba295f538fe1621ece72e70b",
+      "path": "standards/L4/open-source/003-材料许可、贡献来源与可信构建技术规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-OPEN-SOURCE-004",
+      "version": "0.1.0",
+      "sha256": "ad016a3e655a8c6f02c32be07f1498479b72c445ed7a40c9a3279f39c5f9e8b5",
+      "path": "standards/L4/open-source/004-生态维护、漏洞响应与终止支持技术规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-SECURITY-001",
+      "path": "standards/L4/security/001-安全工程与身份系统领域通用基线--v0.1.0.md",
+      "version": "0.1.0",
+      "sha256": "182e17abec2bf736679cc7bfd9527ac2a8122ef9ce707397b8b08c0bdda2ddf2",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-WEB-002",
+      "version": "0.1.0",
+      "sha256": "0f109203a49f79f770b3cac8c23d869bfe7ef65ff15101e6f5f6327eefde8c2a",
+      "path": "standards/L4/web/002-Web-领域通用基线--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L4-WEB-006",
+      "version": "0.1.0",
+      "sha256": "a4e48a93c284f5166a70b59b54a51452811885f1d74d224a0e4a096cf4af155d",
+      "path": "standards/L4/web/006-客户端状态、表单与网络数据技术规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L5-006",
+      "version": "0.1.0",
+      "sha256": "d87ab4e75289a2e0ea4aeb0d12c90f655eb5e0e7ec3a4189831812d7d3c9fbc1",
+      "path": "standards/L5/006-JavaScript-TypeScript-技术适配规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L5-007",
+      "version": "0.1.0",
+      "sha256": "62315479e9414a3fae9bb8cccbbf5e3cc7154d2505059cf56b7b222740d5b132",
+      "path": "standards/L5/007-Python-技术适配规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-L6-001",
+      "version": "0.1.0",
+      "sha256": "7fa991b795e6fb8cc38b0c592927ce5de7cac6a25c7420316dafd317514ffe8c",
+      "path": "standards/L6/001-项目采用与实现验收接口规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-001",
+      "version": "0.1.0",
+      "sha256": "0ece949523e7f87ed006b7e4eb9c100292a85600a63ab6d37b7f55839f107700",
+      "path": "standards/project-governance/001-项目治理领域总则与职责接口--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-002",
+      "version": "0.1.0",
+      "sha256": "0cb5ade3490f63157f47e605e79e895d66e5c73a237377eaf612f253b3d810ec",
+      "path": "standards/project-governance/002-项目立项定位与范围规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-003",
+      "version": "0.1.0",
+      "sha256": "59ecb41602915e7e08da00d2183414d8da5a250e8a6dca87cd4dd5659318ae58",
+      "path": "standards/project-governance/003-需求设计与验收追溯规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-004",
+      "version": "0.1.0",
+      "sha256": "10dfd4e0230c468fec2abbe3f3e81ac61647a8ed1f52bcd6457e86f79b08c8e8",
+      "path": "standards/project-governance/004-仓库命名目录与内容归属规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-005",
+      "version": "0.1.0",
+      "sha256": "a8faccbb9efd9b95a82f6f37a7b791dde717976e1f244e1e7aad7ef16116f36d",
+      "path": "standards/project-governance/005-README品牌与徽章规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-006",
+      "version": "0.1.0",
+      "sha256": "96d5d8e0c9482e76c9c27c166c7977b200c19c61202c585b33ed171fccad47df",
+      "path": "standards/project-governance/006-文档编制与国际化规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-007",
+      "version": "0.1.0",
+      "sha256": "67b05e6b68a1afb48b2912ac2da0483a69adbb86dd650bb3cf7c931f371dba84",
+      "path": "standards/project-governance/007-Git工作区与本地操作规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-008",
+      "version": "0.1.0",
+      "sha256": "d2dbfa016149d9fe39b2a5feb944352ed376e0ad5c407306ece0bff0924bdcf6",
+      "path": "standards/project-governance/008-Git分支同步与冲突处理规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-009",
+      "version": "0.1.0",
+      "sha256": "799e65332866a5f7bade51142e3847c384b74b5f16eed165e671a4aae5ae7fdd",
+      "path": "standards/project-governance/009-变更提案审查与合并规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-010",
+      "version": "0.1.0",
+      "sha256": "d1db150d192dd9fed843ad0b287e94dc5617cb26e4adc6eceb279297c72b6bee",
+      "path": "standards/project-governance/010-工作项里程碑与协作职责规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-011",
+      "version": "0.1.0",
+      "sha256": "303697b951949c18a3d7b1303e25df61452129a41f17ef30357b00015a276c46",
+      "path": "standards/project-governance/011-测试质量门禁与证据规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-012",
+      "version": "0.1.0",
+      "sha256": "f3595e4f4bf4ffbaa58949f02ee22200bd1c5deb955d8251ffc3da937199651c",
+      "path": "standards/project-governance/012-依赖配置与供应链规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-013",
+      "version": "0.1.0",
+      "sha256": "e65c06c70f85f712420eaf5da5536974d0a32c91807a4a6d9aef574aaef7d6a2",
+      "path": "standards/project-governance/013-安全隐私与操作边界规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-014",
+      "version": "0.1.0",
+      "sha256": "2c6b47e5b91e389ebd86f31c52e80413580b51e3eadccfbc7fefb73f57c386f6",
+      "path": "standards/project-governance/014-权属许可与第三方材料规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-015",
+      "version": "0.1.0",
+      "sha256": "3f257cdd88e799be43eb65f287ebce2186aa1bf7ea73718748c4603c8119e85f",
+      "path": "standards/project-governance/015-版本标签与发行规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-016",
+      "version": "0.1.0",
+      "sha256": "e9f9b8be72144a1806087bdd68b25e304b1839403f20dad17e125e62114bcbef",
+      "path": "standards/project-governance/016-部署配置迁移与回滚规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-017",
+      "version": "0.1.0",
+      "sha256": "98631c639c99a1b0a258940fdd2912a532eb35b1f8cfa77df0252ab5bff63e8d",
+      "path": "standards/project-governance/017-维护响应与兼容承诺规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-018",
+      "version": "0.1.0",
+      "sha256": "bd4e0fb1eddefc76a199e80e30b0155ae09547abd83c51e0e7b583131400d19e",
+      "path": "standards/project-governance/018-弃用迁移归档与退役规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-019",
+      "version": "0.1.0",
+      "sha256": "acda3123e8379edc01508137d60e00d1b0516066dae94067ea0c2b7cc88f21b0",
+      "path": "standards/project-governance/019-文件缓存构建物与证据生命周期规范--v0.1.0.md",
+      "selection": "adopted"
+    },
+    {
+      "id": "STD-PG-020",
+      "version": "0.1.0",
+      "sha256": "e36ff6cbe523dd9b5cd6127fb382099367e5447b2933307f3e23f71bc97a803e",
+      "path": "standards/project-governance/020-规范采用例外与升级规范--v0.1.0.md",
+      "selection": "adopted"
+    }
+  ],
+  "requirements": [
+    {
+      "document_id": "STD-PG-001",
+      "clause_id": "PGF-01",
+      "applicability": "applicable",
+      "reason": "独立项目以官方 v0.4.1 的准确条款和实际源码为权威；项目采用、实现与发行分别核验。",
+      "checks": [
+        {
+          "id": "check-pgf-01",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "登记身份、项目文档、依赖和实际验收入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-001",
+      "clause_id": "PGF-02",
+      "applicability": "applicable",
+      "reason": "独立项目以官方 v0.4.1 的准确条款和实际源码为权威；项目采用、实现与发行分别核验。",
+      "checks": [
+        {
+          "id": "check-pgf-02",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "登记身份、项目文档、依赖和实际验收入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-001",
+      "clause_id": "PGF-03",
+      "applicability": "applicable",
+      "reason": "独立项目以官方 v0.4.1 的准确条款和实际源码为权威；项目采用、实现与发行分别核验。",
+      "checks": [
+        {
+          "id": "check-pgf-03",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "登记身份、项目文档、依赖和实际验收入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-001",
+      "clause_id": "PGF-04",
+      "applicability": "applicable",
+      "reason": "独立项目以官方 v0.4.1 的准确条款和实际源码为权威；项目采用、实现与发行分别核验。",
+      "checks": [
+        {
+          "id": "check-pgf-04",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "登记身份、项目文档、依赖和实际验收入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-001",
+      "clause_id": "PGF-05",
+      "applicability": "applicable",
+      "reason": "独立项目以官方 v0.4.1 的准确条款和实际源码为权威；项目采用、实现与发行分别核验。",
+      "checks": [
+        {
+          "id": "check-pgf-05",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "登记身份、项目文档、依赖和实际验收入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-001",
+      "clause_id": "PGF-06",
+      "applicability": "applicable",
+      "reason": "独立项目以官方 v0.4.1 的准确条款和实际源码为权威；项目采用、实现与发行分别核验。",
+      "checks": [
+        {
+          "id": "check-pgf-06",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "登记身份、项目文档、依赖和实际验收入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-002",
+      "clause_id": "PGI-01",
+      "applicability": "applicable",
+      "reason": "本项目为公开源码的本地视觉小说与可选模型及语音服务。",
+      "checks": [
+        {
+          "id": "check-pgi-01",
+          "evidence_level": "semantic-review",
+          "command": "审查 README.md、docs/DEVELOPMENT.md、CHANGELOG.md",
+          "expected": "明确受众、版本、范围、游戏资源与发行边界。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-002",
+      "clause_id": "PGI-02",
+      "applicability": "applicable",
+      "reason": "本项目为公开源码的本地视觉小说与可选模型及语音服务。",
+      "checks": [
+        {
+          "id": "check-pgi-02",
+          "evidence_level": "semantic-review",
+          "command": "审查 README.md、docs/DEVELOPMENT.md、CHANGELOG.md",
+          "expected": "明确受众、版本、范围、游戏资源与发行边界。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-002",
+      "clause_id": "PGI-03",
+      "applicability": "applicable",
+      "reason": "本项目为公开源码的本地视觉小说与可选模型及语音服务。",
+      "checks": [
+        {
+          "id": "check-pgi-03",
+          "evidence_level": "semantic-review",
+          "command": "审查 README.md、docs/DEVELOPMENT.md、CHANGELOG.md",
+          "expected": "明确受众、版本、范围、游戏资源与发行边界。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-002",
+      "clause_id": "PGI-04",
+      "applicability": "applicable",
+      "reason": "本项目为公开源码的本地视觉小说与可选模型及语音服务。",
+      "checks": [
+        {
+          "id": "check-pgi-04",
+          "evidence_level": "semantic-review",
+          "command": "审查 README.md、docs/DEVELOPMENT.md、CHANGELOG.md",
+          "expected": "明确受众、版本、范围、游戏资源与发行边界。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-002",
+      "clause_id": "PGI-05",
+      "applicability": "applicable",
+      "reason": "本项目为公开源码的本地视觉小说与可选模型及语音服务。",
+      "checks": [
+        {
+          "id": "check-pgi-05",
+          "evidence_level": "semantic-review",
+          "command": "审查 README.md、docs/DEVELOPMENT.md、CHANGELOG.md",
+          "expected": "明确受众、版本、范围、游戏资源与发行边界。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-002",
+      "clause_id": "PGI-06",
+      "applicability": "applicable",
+      "reason": "本项目为公开源码的本地视觉小说与可选模型及语音服务。",
+      "checks": [
+        {
+          "id": "check-pgi-06",
+          "evidence_level": "semantic-review",
+          "command": "审查 README.md、docs/DEVELOPMENT.md、CHANGELOG.md",
+          "expected": "明确受众、版本、范围、游戏资源与发行边界。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-003",
+      "clause_id": "PGT-01",
+      "applicability": "applicable",
+      "reason": "源码加载路径、运行状态和保存数据对应项目需求与可执行检查。",
+      "checks": [
+        {
+          "id": "check-pgt-01",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; npm run test:browser",
+          "expected": "18 角色、36 结局和番外保持，加载和存档可达。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-003",
+      "clause_id": "PGT-02",
+      "applicability": "applicable",
+      "reason": "源码加载路径、运行状态和保存数据对应项目需求与可执行检查。",
+      "checks": [
+        {
+          "id": "check-pgt-02",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; npm run test:browser",
+          "expected": "18 角色、36 结局和番外保持，加载和存档可达。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-003",
+      "clause_id": "PGT-03",
+      "applicability": "applicable",
+      "reason": "源码加载路径、运行状态和保存数据对应项目需求与可执行检查。",
+      "checks": [
+        {
+          "id": "check-pgt-03",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; npm run test:browser",
+          "expected": "18 角色、36 结局和番外保持，加载和存档可达。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-003",
+      "clause_id": "PGT-04",
+      "applicability": "applicable",
+      "reason": "源码加载路径、运行状态和保存数据对应项目需求与可执行检查。",
+      "checks": [
+        {
+          "id": "check-pgt-04",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; npm run test:browser",
+          "expected": "18 角色、36 结局和番外保持，加载和存档可达。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-003",
+      "clause_id": "PGT-05",
+      "applicability": "applicable",
+      "reason": "源码加载路径、运行状态和保存数据对应项目需求与可执行检查。",
+      "checks": [
+        {
+          "id": "check-pgt-05",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; npm run test:browser",
+          "expected": "18 角色、36 结局和番外保持，加载和存档可达。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-003",
+      "clause_id": "PGT-06",
+      "applicability": "applicable",
+      "reason": "源码加载路径、运行状态和保存数据对应项目需求与可执行检查。",
+      "checks": [
+        {
+          "id": "check-pgt-06",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; npm run test:browser",
+          "expected": "18 角色、36 结局和番外保持，加载和存档可达。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-004",
+      "clause_id": "PGR-01",
+      "applicability": "applicable",
+      "reason": "原创仓 SummerReply、包 summer-reply、品牌夏日回信；源码、素材、文档、治理分开。",
+      "checks": [
+        {
+          "id": "check-pgr-01",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>；审查 docs/DEVELOPMENT.md",
+          "expected": "名称、文件分类、单一现行文档和链接有效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-004",
+      "clause_id": "PGR-02",
+      "applicability": "applicable",
+      "reason": "原创仓 SummerReply、包 summer-reply、品牌夏日回信；源码、素材、文档、治理分开。",
+      "checks": [
+        {
+          "id": "check-pgr-02",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>；审查 docs/DEVELOPMENT.md",
+          "expected": "名称、文件分类、单一现行文档和链接有效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-004",
+      "clause_id": "PGR-03",
+      "applicability": "applicable",
+      "reason": "原创仓 SummerReply、包 summer-reply、品牌夏日回信；源码、素材、文档、治理分开。",
+      "checks": [
+        {
+          "id": "check-pgr-03",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>；审查 docs/DEVELOPMENT.md",
+          "expected": "名称、文件分类、单一现行文档和链接有效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-004",
+      "clause_id": "PGR-04",
+      "applicability": "applicable",
+      "reason": "原创仓 SummerReply、包 summer-reply、品牌夏日回信；源码、素材、文档、治理分开。",
+      "checks": [
+        {
+          "id": "check-pgr-04",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>；审查 docs/DEVELOPMENT.md",
+          "expected": "名称、文件分类、单一现行文档和链接有效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-004",
+      "clause_id": "PGR-05",
+      "applicability": "applicable",
+      "reason": "游戏逻辑、剧情索引、界面样式和本机服务分目录管理，入口与资源路径见开发指南。",
+      "checks": [
+        {
+          "id": "check-pgr-05",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "准确制品集合与源码身份匹配，内链和静态资源继续工作。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-004",
+      "clause_id": "PGR-06",
+      "applicability": "applicable",
+      "reason": "游戏逻辑、剧情索引、界面样式和本机服务分目录管理，入口与资源路径见开发指南。",
+      "checks": [
+        {
+          "id": "check-pgr-06",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "准确制品集合与源码身份匹配，内链和静态资源继续工作。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-01",
+      "applicability": "applicable",
+      "reason": "本地封面及中英 README 面向用户、开发者，徽章从 project.json 读取。",
+      "checks": [
+        {
+          "id": "check-pge-01",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "官方徽章格式、可见文字、链接、状态与双语导航相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-03",
+      "applicability": "applicable",
+      "reason": "本地封面及中英 README 面向用户、开发者，徽章从 project.json 读取。",
+      "checks": [
+        {
+          "id": "check-pge-03",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "官方徽章格式、可见文字、链接、状态与双语导航相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-04",
+      "applicability": "applicable",
+      "reason": "本地封面及中英 README 面向用户、开发者，徽章从 project.json 读取。",
+      "checks": [
+        {
+          "id": "check-pge-04",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "官方徽章格式、可见文字、链接、状态与双语导航相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-06",
+      "applicability": "applicable",
+      "reason": "本地封面及中英 README 面向用户、开发者，徽章从 project.json 读取。",
+      "checks": [
+        {
+          "id": "check-pge-06",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "官方徽章格式、可见文字、链接、状态与双语导航相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-07",
+      "applicability": "applicable",
+      "reason": "本地封面及中英 README 面向用户、开发者，徽章从 project.json 读取。",
+      "checks": [
+        {
+          "id": "check-pge-07",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "官方徽章格式、可见文字、链接、状态与双语导航相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-02",
+      "applicability": "applicable",
+      "reason": "README 包含已有标题画，基础路径为解压并打开 index.html。",
+      "checks": [
+        {
+          "id": "check-pge-02",
+          "evidence_level": "isolated-implementation",
+          "command": "node checks/check-readme.cjs; npm run test:browser",
+          "expected": "封面在320和1280 CSS px可读；桌面与移动路径实际工作。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-05",
+      "applicability": "applicable",
+      "reason": "README 包含已有标题画，基础路径为解压并打开 index.html。",
+      "checks": [
+        {
+          "id": "check-pge-05",
+          "evidence_level": "isolated-implementation",
+          "command": "node checks/check-readme.cjs; npm run test:browser",
+          "expected": "封面在320和1280 CSS px可读；桌面与移动路径实际工作。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-005",
+      "clause_id": "PGE-08",
+      "applicability": "applicable",
+      "reason": "README 包含已有标题画，基础路径为解压并打开 index.html。",
+      "checks": [
+        {
+          "id": "check-pge-08",
+          "evidence_level": "isolated-implementation",
+          "command": "node checks/check-readme.cjs; npm run test:browser",
+          "expected": "封面在320和1280 CSS px可读；桌面与移动路径实际工作。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-01",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-01",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-02",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-02",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-03",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-03",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-04",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-04",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-05",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-05",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-06",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-06",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-07",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-07",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-006",
+      "clause_id": "PGD-08",
+      "applicability": "applicable",
+      "reason": "项目指南、版本记录、采用合同及 README 翻译分别管理；中文为主，英文入口与中文语义一致。",
+      "checks": [
+        {
+          "id": "check-pgd-08",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-standards.py --standards <source>；逐段阅读 README.md 和 README.en.md",
+          "expected": "源译版本、摘要、角色、命令、许可和导航一致；中文文档标识明确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-01",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-01",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-02",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-02",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-03",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-03",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-04",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-04",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-05",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-05",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-06",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-06",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-09",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-09",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-10",
+      "applicability": "applicable",
+      "reason": "源码工作区使用实际清单进行构建与校验；提交前核对文件范围。",
+      "checks": [
+        {
+          "id": "check-pgw-10",
+          "evidence_level": "semantic-review",
+          "command": "git status --porcelain=v1 -uall; git diff --cached --stat; git ls-files; git show --stat HEAD",
+          "expected": "原始历史可恢复；索引与清单一致，保存和临时文件不进入发行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-07",
+      "applicability": "not-applicable",
+      "reason": "Git 工作区、暂存区和发布提交分别核对；项目提交以准确文件集合为准。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-007",
+      "clause_id": "PGW-08",
+      "applicability": "not-applicable",
+      "reason": "Git 工作区、暂存区和发布提交分别核对；项目提交以准确文件集合为准。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-01",
+      "applicability": "applicable",
+      "reason": "公开源码使用 main 与版本附注标签，保护默认分支并核对提交身份。",
+      "checks": [
+        {
+          "id": "check-pgb-01",
+          "evidence_level": "semantic-review",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-02",
+      "applicability": "applicable",
+      "reason": "公开源码使用 main 与版本附注标签，保护默认分支并核对提交身份。",
+      "checks": [
+        {
+          "id": "check-pgb-02",
+          "evidence_level": "semantic-review",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-03",
+      "applicability": "applicable",
+      "reason": "公开源码使用 main 与版本附注标签，保护默认分支并核对提交身份。",
+      "checks": [
+        {
+          "id": "check-pgb-03",
+          "evidence_level": "semantic-review",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-08",
+      "applicability": "applicable",
+      "reason": "公开源码使用 main 与版本附注标签，保护默认分支并核对提交身份。",
+      "checks": [
+        {
+          "id": "check-pgb-08",
+          "evidence_level": "semantic-review",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-09",
+      "applicability": "applicable",
+      "reason": "公开源码使用 main 与版本附注标签，保护默认分支并核对提交身份。",
+      "checks": [
+        {
+          "id": "check-pgb-09",
+          "evidence_level": "semantic-review",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-11",
+      "applicability": "applicable",
+      "reason": "公开源码使用 main 与版本附注标签，保护默认分支并核对提交身份。",
+      "checks": [
+        {
+          "id": "check-pgb-11",
+          "evidence_level": "semantic-review",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-04",
+      "applicability": "not-applicable",
+      "reason": "Git 仓库管理公开源码、主分支和协作提交；项目不使用子模块或 Git LFS。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-05",
+      "applicability": "not-applicable",
+      "reason": "Git 仓库管理公开源码、主分支和协作提交；项目不使用子模块或 Git LFS。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-06",
+      "applicability": "not-applicable",
+      "reason": "Git 仓库管理公开源码、主分支和协作提交；项目不使用子模块或 Git LFS。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-07",
+      "applicability": "not-applicable",
+      "reason": "Git 仓库管理公开源码、主分支和协作提交；项目不使用子模块或 Git LFS。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-008",
+      "clause_id": "PGB-10",
+      "applicability": "not-applicable",
+      "reason": "Git 仓库管理公开源码、主分支和协作提交；项目不使用子模块或 Git LFS。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-PG-009",
+      "clause_id": "PGC-01",
+      "applicability": "applicable",
+      "reason": "贡献使用 PR 模板；必要检查和独立审查是发行与合并的验收环节。",
+      "checks": [
+        {
+          "id": "check-pgc-01",
+          "evidence_level": "semantic-review",
+          "command": "node .github/scripts/governance_gate.cjs message-file <message>；核 PR、CI 及必要审查",
+          "expected": "标题正文符合官方检查器；准确目标与必要审查、CI分开判定。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-009",
+      "clause_id": "PGC-02",
+      "applicability": "applicable",
+      "reason": "贡献使用 PR 模板；必要检查和独立审查是发行与合并的验收环节。",
+      "checks": [
+        {
+          "id": "check-pgc-02",
+          "evidence_level": "semantic-review",
+          "command": "node .github/scripts/governance_gate.cjs message-file <message>；核 PR、CI 及必要审查",
+          "expected": "标题正文符合官方检查器；准确目标与必要审查、CI分开判定。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-009",
+      "clause_id": "PGC-03",
+      "applicability": "applicable",
+      "reason": "贡献使用 PR 模板；必要检查和独立审查是发行与合并的验收环节。",
+      "checks": [
+        {
+          "id": "check-pgc-03",
+          "evidence_level": "semantic-review",
+          "command": "node .github/scripts/governance_gate.cjs message-file <message>；核 PR、CI 及必要审查",
+          "expected": "标题正文符合官方检查器；准确目标与必要审查、CI分开判定。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-009",
+      "clause_id": "PGC-04",
+      "applicability": "applicable",
+      "reason": "贡献使用 PR 模板；必要检查和独立审查是发行与合并的验收环节。",
+      "checks": [
+        {
+          "id": "check-pgc-04",
+          "evidence_level": "semantic-review",
+          "command": "node .github/scripts/governance_gate.cjs message-file <message>；核 PR、CI 及必要审查",
+          "expected": "标题正文符合官方检查器；准确目标与必要审查、CI分开判定。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-009",
+      "clause_id": "PGC-05",
+      "applicability": "applicable",
+      "reason": "贡献使用 PR 模板；必要检查和独立审查是发行与合并的验收环节。",
+      "checks": [
+        {
+          "id": "check-pgc-05",
+          "evidence_level": "semantic-review",
+          "command": "node .github/scripts/governance_gate.cjs message-file <message>；核 PR、CI 及必要审查",
+          "expected": "标题正文符合官方检查器；准确目标与必要审查、CI分开判定。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-009",
+      "clause_id": "PGC-06",
+      "applicability": "applicable",
+      "reason": "贡献使用 PR 模板；必要检查和独立审查是发行与合并的验收环节。",
+      "checks": [
+        {
+          "id": "check-pgc-06",
+          "evidence_level": "semantic-review",
+          "command": "node .github/scripts/governance_gate.cjs message-file <message>；核 PR、CI 及必要审查",
+          "expected": "标题正文符合官方检查器；准确目标与必要审查、CI分开判定。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-010",
+      "clause_id": "PGK-01",
+      "applicability": "applicable",
+      "reason": "维护者匀跃 Ranzevor 使用公开 Issue、PR及私密安全报告，事项按实际状态记录。",
+      "checks": [
+        {
+          "id": "check-pgk-01",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、.github/ISSUE_TEMPLATE",
+          "expected": "复现、接受条件、责任和恢复入口可找到。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-010",
+      "clause_id": "PGK-02",
+      "applicability": "applicable",
+      "reason": "维护者匀跃 Ranzevor 使用公开 Issue、PR及私密安全报告，事项按实际状态记录。",
+      "checks": [
+        {
+          "id": "check-pgk-02",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、.github/ISSUE_TEMPLATE",
+          "expected": "复现、接受条件、责任和恢复入口可找到。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-010",
+      "clause_id": "PGK-03",
+      "applicability": "applicable",
+      "reason": "维护者匀跃 Ranzevor 使用公开 Issue、PR及私密安全报告，事项按实际状态记录。",
+      "checks": [
+        {
+          "id": "check-pgk-03",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、.github/ISSUE_TEMPLATE",
+          "expected": "复现、接受条件、责任和恢复入口可找到。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-010",
+      "clause_id": "PGK-04",
+      "applicability": "applicable",
+      "reason": "维护者匀跃 Ranzevor 使用公开 Issue、PR及私密安全报告，事项按实际状态记录。",
+      "checks": [
+        {
+          "id": "check-pgk-04",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、.github/ISSUE_TEMPLATE",
+          "expected": "复现、接受条件、责任和恢复入口可找到。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-010",
+      "clause_id": "PGK-05",
+      "applicability": "applicable",
+      "reason": "维护者匀跃 Ranzevor 使用公开 Issue、PR及私密安全报告，事项按实际状态记录。",
+      "checks": [
+        {
+          "id": "check-pgk-05",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、.github/ISSUE_TEMPLATE",
+          "expected": "复现、接受条件、责任和恢复入口可找到。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-010",
+      "clause_id": "PGK-06",
+      "applicability": "applicable",
+      "reason": "维护者匀跃 Ranzevor 使用公开 Issue、PR及私密安全报告，事项按实际状态记录。",
+      "checks": [
+        {
+          "id": "check-pgk-06",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、.github/ISSUE_TEMPLATE",
+          "expected": "复现、接受条件、责任和恢复入口可找到。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-011",
+      "clause_id": "PGQ-01",
+      "applicability": "applicable",
+      "reason": "检查路线逻辑、本机接口、存档、发行清单、治理及浏览器交互。",
+      "checks": [
+        {
+          "id": "check-pgq-01",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; python checks/check-release.py; npm run test:browser",
+          "expected": "正例、直接坏例和合法邻例分别有可复验结果；未运行不记成功。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-011",
+      "clause_id": "PGQ-02",
+      "applicability": "applicable",
+      "reason": "检查路线逻辑、本机接口、存档、发行清单、治理及浏览器交互。",
+      "checks": [
+        {
+          "id": "check-pgq-02",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; python checks/check-release.py; npm run test:browser",
+          "expected": "正例、直接坏例和合法邻例分别有可复验结果；未运行不记成功。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-011",
+      "clause_id": "PGQ-03",
+      "applicability": "applicable",
+      "reason": "检查路线逻辑、本机接口、存档、发行清单、治理及浏览器交互。",
+      "checks": [
+        {
+          "id": "check-pgq-03",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; python checks/check-release.py; npm run test:browser",
+          "expected": "正例、直接坏例和合法邻例分别有可复验结果；未运行不记成功。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-011",
+      "clause_id": "PGQ-04",
+      "applicability": "applicable",
+      "reason": "检查路线逻辑、本机接口、存档、发行清单、治理及浏览器交互。",
+      "checks": [
+        {
+          "id": "check-pgq-04",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; python checks/check-release.py; npm run test:browser",
+          "expected": "正例、直接坏例和合法邻例分别有可复验结果；未运行不记成功。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-011",
+      "clause_id": "PGQ-05",
+      "applicability": "applicable",
+      "reason": "检查路线逻辑、本机接口、存档、发行清单、治理及浏览器交互。",
+      "checks": [
+        {
+          "id": "check-pgq-05",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; python checks/check-release.py; npm run test:browser",
+          "expected": "正例、直接坏例和合法邻例分别有可复验结果；未运行不记成功。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-011",
+      "clause_id": "PGQ-06",
+      "applicability": "applicable",
+      "reason": "检查路线逻辑、本机接口、存档、发行清单、治理及浏览器交互。",
+      "checks": [
+        {
+          "id": "check-pgq-06",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-radio.py; python checks/check-release.py; npm run test:browser",
+          "expected": "正例、直接坏例和合法邻例分别有可复验结果；未运行不记成功。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-012",
+      "clause_id": "PGS-01",
+      "applicability": "applicable",
+      "reason": "Node开发工具锁定，Python格式器固定，WebLLM已固定上游；运行时密钥不在源码。",
+      "checks": [
+        {
+          "id": "check-pgs-01",
+          "evidence_level": "semantic-review",
+          "command": "npm ci --ignore-scripts; 核 package-lock.json 和 THIRD_PARTY_NOTICES.md",
+          "expected": "精确依赖输入、实际组件及许可相符；CI最小权限、凭据排除。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-012",
+      "clause_id": "PGS-02",
+      "applicability": "applicable",
+      "reason": "Node开发工具锁定，Python格式器固定，WebLLM已固定上游；运行时密钥不在源码。",
+      "checks": [
+        {
+          "id": "check-pgs-02",
+          "evidence_level": "semantic-review",
+          "command": "npm ci --ignore-scripts; 核 package-lock.json 和 THIRD_PARTY_NOTICES.md",
+          "expected": "精确依赖输入、实际组件及许可相符；CI最小权限、凭据排除。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-012",
+      "clause_id": "PGS-03",
+      "applicability": "applicable",
+      "reason": "Node开发工具锁定，Python格式器固定，WebLLM已固定上游；运行时密钥不在源码。",
+      "checks": [
+        {
+          "id": "check-pgs-03",
+          "evidence_level": "semantic-review",
+          "command": "npm ci --ignore-scripts; 核 package-lock.json 和 THIRD_PARTY_NOTICES.md",
+          "expected": "精确依赖输入、实际组件及许可相符；CI最小权限、凭据排除。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-012",
+      "clause_id": "PGS-04",
+      "applicability": "applicable",
+      "reason": "Node开发工具锁定，Python格式器固定，WebLLM已固定上游；运行时密钥不在源码。",
+      "checks": [
+        {
+          "id": "check-pgs-04",
+          "evidence_level": "semantic-review",
+          "command": "npm ci --ignore-scripts; 核 package-lock.json 和 THIRD_PARTY_NOTICES.md",
+          "expected": "精确依赖输入、实际组件及许可相符；CI最小权限、凭据排除。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-012",
+      "clause_id": "PGS-05",
+      "applicability": "applicable",
+      "reason": "Node开发工具锁定，Python格式器固定，WebLLM已固定上游；运行时密钥不在源码。",
+      "checks": [
+        {
+          "id": "check-pgs-05",
+          "evidence_level": "semantic-review",
+          "command": "npm ci --ignore-scripts; 核 package-lock.json 和 THIRD_PARTY_NOTICES.md",
+          "expected": "精确依赖输入、实际组件及许可相符；CI最小权限、凭据排除。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-012",
+      "clause_id": "PGS-06",
+      "applicability": "applicable",
+      "reason": "Node开发工具锁定，Python格式器固定，WebLLM已固定上游；运行时密钥不在源码。",
+      "checks": [
+        {
+          "id": "check-pgs-06",
+          "evidence_level": "semantic-review",
+          "command": "npm ci --ignore-scripts; 核 package-lock.json 和 THIRD_PARTY_NOTICES.md",
+          "expected": "精确依赖输入、实际组件及许可相符；CI最小权限、凭据排除。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-013",
+      "clause_id": "PGP-01",
+      "applicability": "applicable",
+      "reason": "玩家存档本机保存，夜话可选外部接口；Radio 限定 loopback Host 与 Origin。",
+      "checks": [
+        {
+          "id": "check-pgp-01",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; python checks/check-release.py; 审查 SECURITY.md",
+          "expected": "合法回环访问通过，错误来源、未公开文件及布尔编号拒绝，存档不分发。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-013",
+      "clause_id": "PGP-02",
+      "applicability": "applicable",
+      "reason": "玩家存档本机保存，夜话可选外部接口；Radio 限定 loopback Host 与 Origin。",
+      "checks": [
+        {
+          "id": "check-pgp-02",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; python checks/check-release.py; 审查 SECURITY.md",
+          "expected": "合法回环访问通过，错误来源、未公开文件及布尔编号拒绝，存档不分发。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-013",
+      "clause_id": "PGP-03",
+      "applicability": "applicable",
+      "reason": "玩家存档本机保存，夜话可选外部接口；Radio 限定 loopback Host 与 Origin。",
+      "checks": [
+        {
+          "id": "check-pgp-03",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; python checks/check-release.py; 审查 SECURITY.md",
+          "expected": "合法回环访问通过，错误来源、未公开文件及布尔编号拒绝，存档不分发。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-013",
+      "clause_id": "PGP-04",
+      "applicability": "applicable",
+      "reason": "玩家存档本机保存，夜话可选外部接口；Radio 限定 loopback Host 与 Origin。",
+      "checks": [
+        {
+          "id": "check-pgp-04",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; python checks/check-release.py; 审查 SECURITY.md",
+          "expected": "合法回环访问通过，错误来源、未公开文件及布尔编号拒绝，存档不分发。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-013",
+      "clause_id": "PGP-05",
+      "applicability": "applicable",
+      "reason": "玩家存档本机保存，夜话可选外部接口；Radio 限定 loopback Host 与 Origin。",
+      "checks": [
+        {
+          "id": "check-pgp-05",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; python checks/check-release.py; 审查 SECURITY.md",
+          "expected": "合法回环访问通过，错误来源、未公开文件及布尔编号拒绝，存档不分发。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-013",
+      "clause_id": "PGP-06",
+      "applicability": "applicable",
+      "reason": "玩家存档本机保存，夜话可选外部接口；Radio 限定 loopback Host 与 Origin。",
+      "checks": [
+        {
+          "id": "check-pgp-06",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; python checks/check-release.py; 审查 SECURITY.md",
+          "expected": "合法回环访问通过，错误来源、未公开文件及布尔编号拒绝，存档不分发。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-01",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-01",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-02",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-02",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-03",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-03",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-04",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-04",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-05",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-05",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-06",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-06",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-07",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-07",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-014",
+      "clause_id": "PGL-08",
+      "applicability": "applicable",
+      "reason": "自有程序采用 Apache-2.0；人物改编、声音、字体与第三方工具分别列明来源及许可。",
+      "checks": [
+        {
+          "id": "check-pgl-08",
+          "evidence_level": "semantic-review",
+          "command": "逐项核 LICENSE-SCOPE.md、THIRD_PARTY_NOTICES.md 和发行清单",
+          "expected": "根许可不扩大到素材；逐项来源、许可、版权和通知随包；异议按原范围处理。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-015",
+      "clause_id": "PGV-01",
+      "applicability": "applicable",
+      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "checks": [
+        {
+          "id": "check-pgv-01",
+          "evidence_level": "semantic-review",
+          "command": "python checks/build-release.py; git ls-remote origin; GitHub Release API",
+          "expected": "源码、注释标签、GitHub 不可变 Release、ZIP、哈希及实际下载一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-015",
+      "clause_id": "PGV-02",
+      "applicability": "applicable",
+      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "checks": [
+        {
+          "id": "check-pgv-02",
+          "evidence_level": "semantic-review",
+          "command": "python checks/build-release.py; git ls-remote origin; GitHub Release API",
+          "expected": "源码、注释标签、GitHub 不可变 Release、ZIP、哈希及实际下载一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-015",
+      "clause_id": "PGV-03",
+      "applicability": "applicable",
+      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "checks": [
+        {
+          "id": "check-pgv-03",
+          "evidence_level": "semantic-review",
+          "command": "python checks/build-release.py; git ls-remote origin; GitHub Release API",
+          "expected": "源码、注释标签、GitHub 不可变 Release、ZIP、哈希及实际下载一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-015",
+      "clause_id": "PGV-04",
+      "applicability": "applicable",
+      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "checks": [
+        {
+          "id": "check-pgv-04",
+          "evidence_level": "semantic-review",
+          "command": "python checks/build-release.py; git ls-remote origin; GitHub Release API",
+          "expected": "源码、注释标签、GitHub 不可变 Release、ZIP、哈希及实际下载一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-015",
+      "clause_id": "PGV-05",
+      "applicability": "applicable",
+      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "checks": [
+        {
+          "id": "check-pgv-05",
+          "evidence_level": "semantic-review",
+          "command": "python checks/build-release.py; git ls-remote origin; GitHub Release API",
+          "expected": "源码、注释标签、GitHub 不可变 Release、ZIP、哈希及实际下载一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-015",
+      "clause_id": "PGV-06",
+      "applicability": "applicable",
+      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "checks": [
+        {
+          "id": "check-pgv-06",
+          "evidence_level": "semantic-review",
+          "command": "python checks/build-release.py; git ls-remote origin; GitHub Release API",
+          "expected": "源码、注释标签、GitHub 不可变 Release、ZIP、哈希及实际下载一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-016",
+      "clause_id": "PGU-01",
+      "applicability": "applicable",
+      "reason": "静态游戏支持存档导出、导入与恢复；不涉及项目管理的生产数据库或账号迁移。",
+      "checks": [
+        {
+          "id": "check-pgu-01",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; 从新 ZIP 解压打开 index.html",
+          "expected": "可用的当前目标、下载与存档恢复可观测。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-016",
+      "clause_id": "PGU-02",
+      "applicability": "applicable",
+      "reason": "静态游戏支持存档导出、导入与恢复；不涉及项目管理的生产数据库或账号迁移。",
+      "checks": [
+        {
+          "id": "check-pgu-02",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; 从新 ZIP 解压打开 index.html",
+          "expected": "可用的当前目标、下载与存档恢复可观测。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-016",
+      "clause_id": "PGU-03",
+      "applicability": "applicable",
+      "reason": "静态游戏支持存档导出、导入与恢复；不涉及项目管理的生产数据库或账号迁移。",
+      "checks": [
+        {
+          "id": "check-pgu-03",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; 从新 ZIP 解压打开 index.html",
+          "expected": "可用的当前目标、下载与存档恢复可观测。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-016",
+      "clause_id": "PGU-04",
+      "applicability": "applicable",
+      "reason": "静态游戏支持存档导出、导入与恢复；不涉及项目管理的生产数据库或账号迁移。",
+      "checks": [
+        {
+          "id": "check-pgu-04",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; 从新 ZIP 解压打开 index.html",
+          "expected": "可用的当前目标、下载与存档恢复可观测。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-016",
+      "clause_id": "PGU-05",
+      "applicability": "applicable",
+      "reason": "静态游戏支持存档导出、导入与恢复；不涉及项目管理的生产数据库或账号迁移。",
+      "checks": [
+        {
+          "id": "check-pgu-05",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; 从新 ZIP 解压打开 index.html",
+          "expected": "可用的当前目标、下载与存档恢复可观测。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-016",
+      "clause_id": "PGU-06",
+      "applicability": "applicable",
+      "reason": "静态游戏支持存档导出、导入与恢复；不涉及项目管理的生产数据库或账号迁移。",
+      "checks": [
+        {
+          "id": "check-pgu-06",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; 从新 ZIP 解压打开 index.html",
+          "expected": "可用的当前目标、下载与存档恢复可观测。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-017",
+      "clause_id": "PGM-01",
+      "applicability": "applicable",
+      "reason": "维护与贡献入口包括 Issues、PR、私密漏洞报告及维护指南。",
+      "checks": [
+        {
+          "id": "check-pgm-01",
+          "evidence_level": "semantic-review",
+          "command": "审查 docs/RELEASE.md、SECURITY.md、CHANGELOG.md",
+          "expected": "支持对象、报告、修复发行及停止维护入口在文档中一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-017",
+      "clause_id": "PGM-02",
+      "applicability": "applicable",
+      "reason": "维护与贡献入口包括 Issues、PR、私密漏洞报告及维护指南。",
+      "checks": [
+        {
+          "id": "check-pgm-02",
+          "evidence_level": "semantic-review",
+          "command": "审查 docs/RELEASE.md、SECURITY.md、CHANGELOG.md",
+          "expected": "支持对象、报告、修复发行及停止维护入口在文档中一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-017",
+      "clause_id": "PGM-03",
+      "applicability": "applicable",
+      "reason": "维护与贡献入口包括 Issues、PR、私密漏洞报告及维护指南。",
+      "checks": [
+        {
+          "id": "check-pgm-03",
+          "evidence_level": "semantic-review",
+          "command": "审查 docs/RELEASE.md、SECURITY.md、CHANGELOG.md",
+          "expected": "支持对象、报告、修复发行及停止维护入口在文档中一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-017",
+      "clause_id": "PGM-04",
+      "applicability": "applicable",
+      "reason": "维护与贡献入口包括 Issues、PR、私密漏洞报告及维护指南。",
+      "checks": [
+        {
+          "id": "check-pgm-04",
+          "evidence_level": "semantic-review",
+          "command": "审查 docs/RELEASE.md、SECURITY.md、CHANGELOG.md",
+          "expected": "支持对象、报告、修复发行及停止维护入口在文档中一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-017",
+      "clause_id": "PGM-05",
+      "applicability": "applicable",
+      "reason": "维护与贡献入口包括 Issues、PR、私密漏洞报告及维护指南。",
+      "checks": [
+        {
+          "id": "check-pgm-05",
+          "evidence_level": "semantic-review",
+          "command": "审查 docs/RELEASE.md、SECURITY.md、CHANGELOG.md",
+          "expected": "支持对象、报告、修复发行及停止维护入口在文档中一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-017",
+      "clause_id": "PGM-06",
+      "applicability": "applicable",
+      "reason": "维护与贡献入口包括 Issues、PR、私密漏洞报告及维护指南。",
+      "checks": [
+        {
+          "id": "check-pgm-06",
+          "evidence_level": "semantic-review",
+          "command": "审查 docs/RELEASE.md、SECURITY.md、CHANGELOG.md",
+          "expected": "支持对象、报告、修复发行及停止维护入口在文档中一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-018",
+      "clause_id": "PGA-01",
+      "applicability": "applicable",
+      "reason": "发行维护包括兼容性、备份恢复、制品身份与退役管理；操作按实际发行对象记录。",
+      "checks": [
+        {
+          "id": "check-pga-01",
+          "evidence_level": "semantic-review",
+          "command": "核 CHANGELOG.md、docs/RELEASE.md 与对应发行制品的实际版本",
+          "expected": "发行身份、维护入口及适用的迁移方式准确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-018",
+      "clause_id": "PGA-02",
+      "applicability": "applicable",
+      "reason": "发行维护包括兼容性、备份恢复、制品身份与退役管理；操作按实际发行对象记录。",
+      "checks": [
+        {
+          "id": "check-pga-02",
+          "evidence_level": "semantic-review",
+          "command": "核 CHANGELOG.md、docs/RELEASE.md 与对应发行制品的实际版本",
+          "expected": "发行身份、维护入口及适用的迁移方式准确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-018",
+      "clause_id": "PGA-03",
+      "applicability": "applicable",
+      "reason": "发行维护包括兼容性、备份恢复、制品身份与退役管理；操作按实际发行对象记录。",
+      "checks": [
+        {
+          "id": "check-pga-03",
+          "evidence_level": "semantic-review",
+          "command": "核 CHANGELOG.md、docs/RELEASE.md 与对应发行制品的实际版本",
+          "expected": "发行身份、维护入口及适用的迁移方式准确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-018",
+      "clause_id": "PGA-04",
+      "applicability": "applicable",
+      "reason": "发行维护包括兼容性、备份恢复、制品身份与退役管理；操作按实际发行对象记录。",
+      "checks": [
+        {
+          "id": "check-pga-04",
+          "evidence_level": "semantic-review",
+          "command": "核 CHANGELOG.md、docs/RELEASE.md 与对应发行制品的实际版本",
+          "expected": "发行身份、维护入口及适用的迁移方式准确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-018",
+      "clause_id": "PGA-05",
+      "applicability": "applicable",
+      "reason": "发行维护包括兼容性、备份恢复、制品身份与退役管理；操作按实际发行对象记录。",
+      "checks": [
+        {
+          "id": "check-pga-05",
+          "evidence_level": "semantic-review",
+          "command": "核 CHANGELOG.md、docs/RELEASE.md 与对应发行制品的实际版本",
+          "expected": "发行身份、维护入口及适用的迁移方式准确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-018",
+      "clause_id": "PGA-06",
+      "applicability": "applicable",
+      "reason": "发行维护包括兼容性、备份恢复、制品身份与退役管理；操作按实际发行对象记录。",
+      "checks": [
+        {
+          "id": "check-pga-06",
+          "evidence_level": "semantic-review",
+          "command": "核 CHANGELOG.md、docs/RELEASE.md 与对应发行制品的实际版本",
+          "expected": "发行身份、维护入口及适用的迁移方式准确。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-019",
+      "clause_id": "PGX-01",
+      "applicability": "applicable",
+      "reason": "发行清单可重复构建；临时产物和玩家存档不纳入公开源码。",
+      "checks": [
+        {
+          "id": "check-pgx-01",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; git check-ignore evidence/local-runtime/probe",
+          "expected": "唯一正式源码，重建和忽略规则实际生效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-019",
+      "clause_id": "PGX-02",
+      "applicability": "applicable",
+      "reason": "发行清单可重复构建；临时产物和玩家存档不纳入公开源码。",
+      "checks": [
+        {
+          "id": "check-pgx-02",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; git check-ignore evidence/local-runtime/probe",
+          "expected": "唯一正式源码，重建和忽略规则实际生效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-019",
+      "clause_id": "PGX-03",
+      "applicability": "applicable",
+      "reason": "发行清单可重复构建；临时产物和玩家存档不纳入公开源码。",
+      "checks": [
+        {
+          "id": "check-pgx-03",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; git check-ignore evidence/local-runtime/probe",
+          "expected": "唯一正式源码，重建和忽略规则实际生效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-019",
+      "clause_id": "PGX-04",
+      "applicability": "applicable",
+      "reason": "发行清单可重复构建；临时产物和玩家存档不纳入公开源码。",
+      "checks": [
+        {
+          "id": "check-pgx-04",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; git check-ignore evidence/local-runtime/probe",
+          "expected": "唯一正式源码，重建和忽略规则实际生效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-019",
+      "clause_id": "PGX-05",
+      "applicability": "applicable",
+      "reason": "发行清单可重复构建；临时产物和玩家存档不纳入公开源码。",
+      "checks": [
+        {
+          "id": "check-pgx-05",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; git check-ignore evidence/local-runtime/probe",
+          "expected": "唯一正式源码，重建和忽略规则实际生效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-019",
+      "clause_id": "PGX-06",
+      "applicability": "applicable",
+      "reason": "发行清单可重复构建；临时产物和玩家存档不纳入公开源码。",
+      "checks": [
+        {
+          "id": "check-pgx-06",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-release.py; git check-ignore evidence/local-runtime/probe",
+          "expected": "唯一正式源码，重建和忽略规则实际生效。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-020",
+      "clause_id": "PGN-01",
+      "applicability": "applicable",
+      "reason": "项目采用 Standards v0.4.1 正式源包，记录准确条款、依赖关系及项目配置。",
+      "checks": [
+        {
+          "id": "check-pgn-01",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "采用记录使用准确规范身份、适用事实和执行合同。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-020",
+      "clause_id": "PGN-02",
+      "applicability": "applicable",
+      "reason": "项目采用 Standards v0.4.1 正式源包，记录准确条款、依赖关系及项目配置。",
+      "checks": [
+        {
+          "id": "check-pgn-02",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "采用记录使用准确规范身份、适用事实和执行合同。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-020",
+      "clause_id": "PGN-03",
+      "applicability": "applicable",
+      "reason": "项目采用 Standards v0.4.1 正式源包，记录准确条款、依赖关系及项目配置。",
+      "checks": [
+        {
+          "id": "check-pgn-03",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "采用记录使用准确规范身份、适用事实和执行合同。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-020",
+      "clause_id": "PGN-05",
+      "applicability": "applicable",
+      "reason": "项目采用 Standards v0.4.1 正式源包，记录准确条款、依赖关系及项目配置。",
+      "checks": [
+        {
+          "id": "check-pgn-05",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "采用记录使用准确规范身份、适用事实和执行合同。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-020",
+      "clause_id": "PGN-06",
+      "applicability": "applicable",
+      "reason": "项目采用 Standards v0.4.1 正式源包，记录准确条款、依赖关系及项目配置。",
+      "checks": [
+        {
+          "id": "check-pgn-06",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "采用记录使用准确规范身份、适用事实和执行合同。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-PG-020",
+      "clause_id": "PGN-04",
+      "applicability": "not-applicable",
+      "reason": "项目采用记录列出适用要求与检查入口，条件依赖见专项判定。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-L0-001",
+      "clause_id": "ARC-01",
+      "applicability": "applicable",
+      "reason": "按项目治理、Web、本地脚本及开源发布实际组成划分职责。",
+      "checks": [
+        {
+          "id": "check-arc-01",
+          "evidence_level": "semantic-review",
+          "command": "审查 adoption.json 与 docs/DEVELOPMENT.md",
+          "expected": "采用范围对应实际组成。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L0-001",
+      "clause_id": "ARC-04",
+      "applicability": "applicable",
+      "reason": "按项目治理、Web、本地脚本及开源发布实际组成划分职责。",
+      "checks": [
+        {
+          "id": "check-arc-04",
+          "evidence_level": "semantic-review",
+          "command": "审查 adoption.json 与 docs/DEVELOPMENT.md",
+          "expected": "采用范围对应实际组成。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L1-001",
+      "clause_id": "GG-02",
+      "applicability": "applicable",
+      "reason": "准确选择、授权以及采用/实际实现分别记录。",
+      "checks": [
+        {
+          "id": "check-gg-02",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "规范记录和实施结果不混淆。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L1-001",
+      "clause_id": "GG-04",
+      "applicability": "applicable",
+      "reason": "准确选择、授权以及采用/实际实现分别记录。",
+      "checks": [
+        {
+          "id": "check-gg-04",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "规范记录和实施结果不混淆。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L1-001",
+      "clause_id": "GG-05",
+      "applicability": "applicable",
+      "reason": "准确选择、授权以及采用/实际实现分别记录。",
+      "checks": [
+        {
+          "id": "check-gg-05",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "规范记录和实施结果不混淆。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L1-001",
+      "clause_id": "GG-07",
+      "applicability": "applicable",
+      "reason": "准确选择、授权以及采用/实际实现分别记录。",
+      "checks": [
+        {
+          "id": "check-gg-07",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "规范记录和实施结果不混淆。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L2-001",
+      "clause_id": "ORG-02",
+      "applicability": "applicable",
+      "reason": "单人维护者管理公开项目，协作者使用 PR，准确归档后续移交。",
+      "checks": [
+        {
+          "id": "check-org-02",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、PR 模板与发行验收入口",
+          "expected": "责任与实际审查对象匹配。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L2-001",
+      "clause_id": "ORG-06",
+      "applicability": "applicable",
+      "reason": "单人维护者管理公开项目，协作者使用 PR，准确归档后续移交。",
+      "checks": [
+        {
+          "id": "check-org-06",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、PR 模板与发行验收入口",
+          "expected": "责任与实际审查对象匹配。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L2-001",
+      "clause_id": "ORG-07",
+      "applicability": "applicable",
+      "reason": "单人维护者管理公开项目，协作者使用 PR，准确归档后续移交。",
+      "checks": [
+        {
+          "id": "check-org-07",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、PR 模板与发行验收入口",
+          "expected": "责任与实际审查对象匹配。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L2-001",
+      "clause_id": "ORG-09",
+      "applicability": "applicable",
+      "reason": "单人维护者管理公开项目，协作者使用 PR，准确归档后续移交。",
+      "checks": [
+        {
+          "id": "check-org-09",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、PR 模板与发行验收入口",
+          "expected": "责任与实际审查对象匹配。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L2-001",
+      "clause_id": "ORG-13",
+      "applicability": "applicable",
+      "reason": "单人维护者管理公开项目，协作者使用 PR，准确归档后续移交。",
+      "checks": [
+        {
+          "id": "check-org-13",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、PR 模板与发行验收入口",
+          "expected": "责任与实际审查对象匹配。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L2-001",
+      "clause_id": "ORG-14",
+      "applicability": "applicable",
+      "reason": "单人维护者管理公开项目，协作者使用 PR，准确归档后续移交。",
+      "checks": [
+        {
+          "id": "check-org-14",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、PR 模板与发行验收入口",
+          "expected": "责任与实际审查对象匹配。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-01",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-01",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-02",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-02",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-03",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-03",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-04",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-04",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-05",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-05",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-06",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-06",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-11",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-11",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-12",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-12",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-14",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-14",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-16",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-16",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-17",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-17",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-18",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-18",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-19",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-19",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-20",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-20",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-21",
+      "applicability": "applicable",
+      "reason": "当前工程为静态游戏、可选回环 Python 服务和公开源码；发行治理和真实工具链按对应入口核验。",
+      "checks": [
+        {
+          "id": "check-ce-21",
+          "evidence_level": "isolated-implementation",
+          "command": "npm test; python checks/check-release.py; python checks/check-standards.py --standards <source>",
+          "expected": "实际源码、测试、配置、文档、依赖和发行边界一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-07",
+      "applicability": "applicable",
+      "reason": "浏览器交互、存档、外部夜话和本机服务存在真实状态、资源和异常。",
+      "checks": [
+        {
+          "id": "check-ce-07",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "游戏页面、离线与权限边界、存档和下载行为按目标检验。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-08",
+      "applicability": "applicable",
+      "reason": "浏览器交互、存档、外部夜话和本机服务存在真实状态、资源和异常。",
+      "checks": [
+        {
+          "id": "check-ce-08",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "游戏页面、离线与权限边界、存档和下载行为按目标检验。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-09",
+      "applicability": "applicable",
+      "reason": "浏览器交互、存档、外部夜话和本机服务存在真实状态、资源和异常。",
+      "checks": [
+        {
+          "id": "check-ce-09",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "游戏页面、离线与权限边界、存档和下载行为按目标检验。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-10",
+      "applicability": "applicable",
+      "reason": "浏览器交互、存档、外部夜话和本机服务存在真实状态、资源和异常。",
+      "checks": [
+        {
+          "id": "check-ce-10",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "游戏页面、离线与权限边界、存档和下载行为按目标检验。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-13",
+      "applicability": "applicable",
+      "reason": "浏览器交互、存档、外部夜话和本机服务存在真实状态、资源和异常。",
+      "checks": [
+        {
+          "id": "check-ce-13",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "游戏页面、离线与权限边界、存档和下载行为按目标检验。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L3-001",
+      "clause_id": "CE-15",
+      "applicability": "applicable",
+      "reason": "浏览器交互、存档、外部夜话和本机服务存在真实状态、资源和异常。",
+      "checks": [
+        {
+          "id": "check-ce-15",
+          "evidence_level": "isolated-implementation",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "游戏页面、离线与权限边界、存档和下载行为按目标检验。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-01",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-01",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-02",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-02",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-03",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-03",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-04",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-04",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-05",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-05",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-06",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-06",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-07",
+      "applicability": "applicable",
+      "reason": "项目采用、检查执行结果与公开发行状态分别记录。",
+      "checks": [
+        {
+          "id": "check-adp-07",
+          "evidence_level": "document-structure",
+          "command": "python checks/check-standards.py --standards <source>",
+          "expected": "准确条款与实际项目、检查入口和结果身份可追溯。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L6-001",
+      "clause_id": "ADP-08",
+      "applicability": "not-applicable",
+      "reason": "本项目公开源码、文档、可执行程序与实际发行制品。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-001",
+      "clause_id": "OSS-R01",
+      "applicability": "applicable",
+      "reason": "发行以解压 ZIP 和源码形式供使用者取得，版本及兼容单列。",
+      "checks": [
+        {
+          "id": "check-oss-r01",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "制品与真实交付入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-001",
+      "clause_id": "OSS-R02",
+      "applicability": "applicable",
+      "reason": "发行以解压 ZIP 和源码形式供使用者取得，版本及兼容单列。",
+      "checks": [
+        {
+          "id": "check-oss-r02",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "制品与真实交付入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-001",
+      "clause_id": "OSS-R03",
+      "applicability": "applicable",
+      "reason": "发行以解压 ZIP 和源码形式供使用者取得，版本及兼容单列。",
+      "checks": [
+        {
+          "id": "check-oss-r03",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "制品与真实交付入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-001",
+      "clause_id": "OSS-R04",
+      "applicability": "applicable",
+      "reason": "发行以解压 ZIP 和源码形式供使用者取得，版本及兼容单列。",
+      "checks": [
+        {
+          "id": "check-oss-r04",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "制品与真实交付入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-001",
+      "clause_id": "OSS-R05",
+      "applicability": "applicable",
+      "reason": "发行以解压 ZIP 和源码形式供使用者取得，版本及兼容单列。",
+      "checks": [
+        {
+          "id": "check-oss-r05",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-release.py; npm run test:browser",
+          "expected": "制品与真实交付入口一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M01",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m01",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M02",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m02",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M03",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m03",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M04",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m04",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M05",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m05",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M06",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m06",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M07",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m07",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M08",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m08",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M09",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m09",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M10",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m10",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M11",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m11",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M12",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m12",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M13",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m13",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M14",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m14",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M15",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m15",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M16",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m16",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M17",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m17",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-002",
+      "clause_id": "M18",
+      "applicability": "applicable",
+      "reason": "项目公开源码、支持贡献、区分软件与素材许可，并提供锁定构建、私密漏洞报告及发行维护入口。",
+      "checks": [
+        {
+          "id": "check-m18",
+          "evidence_level": "semantic-review",
+          "command": "审查发行清单、许可、平台控制与 CI",
+          "expected": "公开承诺及消费可核，组件身份与范围相符。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-003",
+      "clause_id": "OSS-B01",
+      "applicability": "applicable",
+      "reason": "分发 JavaScript、第三方 WASM、媒体和许可；开发依赖与运行发行边界分开。",
+      "checks": [
+        {
+          "id": "check-oss-b01",
+          "evidence_level": "semantic-review",
+          "command": "核 THIRD_PARTY_NOTICES.md、package-lock.json 和 FILE-MANIFEST.json",
+          "expected": "来源与许可分配、制品及组件清单对应。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-003",
+      "clause_id": "OSS-B02",
+      "applicability": "applicable",
+      "reason": "分发 JavaScript、第三方 WASM、媒体和许可；开发依赖与运行发行边界分开。",
+      "checks": [
+        {
+          "id": "check-oss-b02",
+          "evidence_level": "semantic-review",
+          "command": "核 THIRD_PARTY_NOTICES.md、package-lock.json 和 FILE-MANIFEST.json",
+          "expected": "来源与许可分配、制品及组件清单对应。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-003",
+      "clause_id": "OSS-B03",
+      "applicability": "applicable",
+      "reason": "分发 JavaScript、第三方 WASM、媒体和许可；开发依赖与运行发行边界分开。",
+      "checks": [
+        {
+          "id": "check-oss-b03",
+          "evidence_level": "semantic-review",
+          "command": "核 THIRD_PARTY_NOTICES.md、package-lock.json 和 FILE-MANIFEST.json",
+          "expected": "来源与许可分配、制品及组件清单对应。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-003",
+      "clause_id": "OSS-B04",
+      "applicability": "applicable",
+      "reason": "分发 JavaScript、第三方 WASM、媒体和许可；开发依赖与运行发行边界分开。",
+      "checks": [
+        {
+          "id": "check-oss-b04",
+          "evidence_level": "semantic-review",
+          "command": "核 THIRD_PARTY_NOTICES.md、package-lock.json 和 FILE-MANIFEST.json",
+          "expected": "来源与许可分配、制品及组件清单对应。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-003",
+      "clause_id": "OSS-B05",
+      "applicability": "applicable",
+      "reason": "分发 JavaScript、第三方 WASM、媒体和许可；开发依赖与运行发行边界分开。",
+      "checks": [
+        {
+          "id": "check-oss-b05",
+          "evidence_level": "semantic-review",
+          "command": "核 THIRD_PARTY_NOTICES.md、package-lock.json 和 FILE-MANIFEST.json",
+          "expected": "来源与许可分配、制品及组件清单对应。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-004",
+      "clause_id": "OSS-M01",
+      "applicability": "applicable",
+      "reason": "维护入口包括公开贡献、私密安全报告、版本记录与离线验证。",
+      "checks": [
+        {
+          "id": "check-oss-m01",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、CHANGELOG.md",
+          "expected": "维护和用户消费范围一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-004",
+      "clause_id": "OSS-M02",
+      "applicability": "applicable",
+      "reason": "维护入口包括公开贡献、私密安全报告、版本记录与离线验证。",
+      "checks": [
+        {
+          "id": "check-oss-m02",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、CHANGELOG.md",
+          "expected": "维护和用户消费范围一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-004",
+      "clause_id": "OSS-M03",
+      "applicability": "applicable",
+      "reason": "维护入口包括公开贡献、私密安全报告、版本记录与离线验证。",
+      "checks": [
+        {
+          "id": "check-oss-m03",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、CHANGELOG.md",
+          "expected": "维护和用户消费范围一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-OPEN-SOURCE-004",
+      "clause_id": "OSS-M04",
+      "applicability": "applicable",
+      "reason": "维护入口包括公开贡献、私密安全报告、版本记录与离线验证。",
+      "checks": [
+        {
+          "id": "check-oss-m04",
+          "evidence_level": "semantic-review",
+          "command": "审查 CONTRIBUTING.md、SECURITY.md、CHANGELOG.md",
+          "expected": "维护和用户消费范围一致。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-006",
+      "clause_id": "STK-01",
+      "applicability": "applicable",
+      "reason": "普通浏览器脚本、Node测试、JSON存档和夜话异步任务；不分发 npm 库。",
+      "checks": [
+        {
+          "id": "check-stk-01",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run format:check; npm run test:browser",
+          "expected": "浏览器与 Node 入口、异步状态和实际消费分别可验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-006",
+      "clause_id": "STK-02",
+      "applicability": "applicable",
+      "reason": "普通浏览器脚本、Node测试、JSON存档和夜话异步任务；不分发 npm 库。",
+      "checks": [
+        {
+          "id": "check-stk-02",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run format:check; npm run test:browser",
+          "expected": "浏览器与 Node 入口、异步状态和实际消费分别可验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-006",
+      "clause_id": "STK-03",
+      "applicability": "applicable",
+      "reason": "普通浏览器脚本、Node测试、JSON存档和夜话异步任务；不分发 npm 库。",
+      "checks": [
+        {
+          "id": "check-stk-03",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run format:check; npm run test:browser",
+          "expected": "浏览器与 Node 入口、异步状态和实际消费分别可验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-006",
+      "clause_id": "STK-04",
+      "applicability": "applicable",
+      "reason": "普通浏览器脚本、Node测试、JSON存档和夜话异步任务；不分发 npm 库。",
+      "checks": [
+        {
+          "id": "check-stk-04",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run format:check; npm run test:browser",
+          "expected": "浏览器与 Node 入口、异步状态和实际消费分别可验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-006",
+      "clause_id": "STK-05",
+      "applicability": "applicable",
+      "reason": "普通浏览器脚本、Node测试、JSON存档和夜话异步任务；不分发 npm 库。",
+      "checks": [
+        {
+          "id": "check-stk-05",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run format:check; npm run test:browser",
+          "expected": "浏览器与 Node 入口、异步状态和实际消费分别可验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-006",
+      "clause_id": "STK-06",
+      "applicability": "applicable",
+      "reason": "普通浏览器脚本、Node测试、JSON存档和夜话异步任务；不分发 npm 库。",
+      "checks": [
+        {
+          "id": "check-stk-06",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run format:check; npm run test:browser",
+          "expected": "浏览器与 Node 入口、异步状态和实际消费分别可验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-007",
+      "clause_id": "STK-01",
+      "applicability": "applicable",
+      "reason": "Python 3.12 本地入口、回环 HTTP、可选配音及构建；实际异常和资源终态。",
+      "checks": [
+        {
+          "id": "check-stk-01",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-radio.py; python checks/check-feiyu.py; python checks/check-release.py",
+          "expected": "合法及异常数据、回环和制品按声明行为运行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-007",
+      "clause_id": "STK-02",
+      "applicability": "applicable",
+      "reason": "Python 3.12 本地入口、回环 HTTP、可选配音及构建；实际异常和资源终态。",
+      "checks": [
+        {
+          "id": "check-stk-02",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-radio.py; python checks/check-feiyu.py; python checks/check-release.py",
+          "expected": "合法及异常数据、回环和制品按声明行为运行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-007",
+      "clause_id": "STK-03",
+      "applicability": "applicable",
+      "reason": "Python 3.12 本地入口、回环 HTTP、可选配音及构建；实际异常和资源终态。",
+      "checks": [
+        {
+          "id": "check-stk-03",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-radio.py; python checks/check-feiyu.py; python checks/check-release.py",
+          "expected": "合法及异常数据、回环和制品按声明行为运行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-007",
+      "clause_id": "STK-04",
+      "applicability": "applicable",
+      "reason": "Python 3.12 本地入口、回环 HTTP、可选配音及构建；实际异常和资源终态。",
+      "checks": [
+        {
+          "id": "check-stk-04",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-radio.py; python checks/check-feiyu.py; python checks/check-release.py",
+          "expected": "合法及异常数据、回环和制品按声明行为运行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-007",
+      "clause_id": "STK-05",
+      "applicability": "applicable",
+      "reason": "Python 3.12 本地入口、回环 HTTP、可选配音及构建；实际异常和资源终态。",
+      "checks": [
+        {
+          "id": "check-stk-05",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-radio.py; python checks/check-feiyu.py; python checks/check-release.py",
+          "expected": "合法及异常数据、回环和制品按声明行为运行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L5-007",
+      "clause_id": "STK-06",
+      "applicability": "applicable",
+      "reason": "Python 3.12 本地入口、回环 HTTP、可选配音及构建；实际异常和资源终态。",
+      "checks": [
+        {
+          "id": "check-stk-06",
+          "evidence_level": "semantic-review",
+          "command": "python checks/check-radio.py; python checks/check-feiyu.py; python checks/check-release.py",
+          "expected": "合法及异常数据、回环和制品按声明行为运行。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-GAME-005",
+      "clause_id": "G-STATE-01",
+      "applicability": "applicable",
+      "reason": "视觉小说的玩家互动和一致快照存档使用本地状态。",
+      "checks": [
+        {
+          "id": "check-g-state-01",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run test:browser",
+          "expected": "正常剧情、自动存档和回读保持进度。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-GAME-005",
+      "clause_id": "G-STATE-04",
+      "applicability": "applicable",
+      "reason": "视觉小说的玩家互动和一致快照存档使用本地状态。",
+      "checks": [
+        {
+          "id": "check-g-state-04",
+          "evidence_level": "semantic-review",
+          "command": "npm test; npm run test:browser",
+          "expected": "正常剧情、自动存档和回读保持进度。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-001",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-001",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-002",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-002",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-003",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-003",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-004",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-004",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-007",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-007",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-008",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-008",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-009",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-009",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-010",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-010",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-011",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-011",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-012",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-012",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-013",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-013",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-014",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-014",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-015",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-015",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-016",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-016",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-018",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-018",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-019",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-019",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-002",
+      "clause_id": "WEB-020",
+      "applicability": "applicable",
+      "reason": "静态游戏包含浏览器界面、剧情状态、媒体资源和可选本机服务。",
+      "checks": [
+        {
+          "id": "check-web-020",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "浏览器界面、资源路径、存档、可选服务的真实入口得到验证。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-001",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-001",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-002",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-002",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-004",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-004",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-005",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-005",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-006",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-006",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-008",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-008",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-014",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-014",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-016",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-016",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-WEB-006",
+      "clause_id": "WEB-017",
+      "applicability": "applicable",
+      "reason": "游戏本地保存、可取消的夜话请求和导入导出。",
+      "checks": [
+        {
+          "id": "check-web-017",
+          "evidence_level": "semantic-review",
+          "command": "npm run test:browser; python checks/check-radio.py",
+          "expected": "在本地环境观察保存、刷新、输入和错误反馈。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "document_id": "STD-L4-GAME-005",
+      "clause_id": "G-STATE-02",
+      "applicability": "not-applicable",
+      "reason": "本离线发行无多人服务器、联网结算与重连状态。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-L4-GAME-005",
+      "clause_id": "G-STATE-03",
+      "applicability": "not-applicable",
+      "reason": "本离线发行无多人服务器、联网结算与重连状态。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-L4-GAME-005",
+      "clause_id": "G-STATE-05",
+      "applicability": "not-applicable",
+      "reason": "本离线发行无多人服务器、联网结算与重连状态。",
+      "checks": []
+    },
+    {
+      "document_id": "STD-L4-SECURITY-001",
+      "clause_id": "§03",
+      "applicability": "applicable",
+      "reason": "本机 HTTP、浏览器存档与可选外部模型存在实际信任边界。",
+      "checks": [
+        {
+          "id": "check-threat-boundary",
+          "evidence_level": "isolated-implementation",
+          "command": "python checks/check-radio.py; 审查 docs/SECURITY-ARCHITECTURE.md",
+          "expected": "实际资产、风险与控制对应；合法本机访问和非法来源、路径及数据拒绝分别观察。",
+          "actual": null,
+          "status": "not-run",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "from": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-04"
+      },
+      "to": {
+        "document_id": "STD-L1-001",
+        "clause_id": "GG-05"
+      },
+      "interface": "governance/four-independent-lifecycle-axes",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-05"
+      },
+      "to": {
+        "document_id": "STD-L0-001",
+        "clause_id": "ARC-01"
+      },
+      "interface": "governance/composable-layer-responsibility",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-05"
+      },
+      "to": {
+        "document_id": "STD-L0-001",
+        "clause_id": "ARC-04"
+      },
+      "interface": "governance/cross-domain-authoritative-guarantees",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-06"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-04"
+      },
+      "interface": "governance/executable-acceptance-contract",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-06"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-05"
+      },
+      "interface": "governance/evidence-layer-and-observation",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-002",
+        "clause_id": "PGI-06"
+      },
+      "to": {
+        "document_id": "STD-PG-003",
+        "clause_id": "PGT-01"
+      },
+      "interface": "governance/charter-requirement-handoff",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-003",
+        "clause_id": "PGT-01"
+      },
+      "to": {
+        "document_id": "STD-PG-002",
+        "clause_id": "PGI-01"
+      },
+      "interface": "governance/requirement-origin-and-business-endpoint",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-003",
+        "clause_id": "PGT-03"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-01"
+      },
+      "interface": "governance/file-test-delivery-contract",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-003",
+        "clause_id": "PGT-04"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-05"
+      },
+      "interface": "governance/implementation-evidence-layer",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-004",
+        "clause_id": "PGR-05"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-03"
+      },
+      "interface": "governance/source-product-identity",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-004",
+        "clause_id": "PGR-06"
+      },
+      "to": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-05"
+      },
+      "interface": "governance/adopted-coordinate-change",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-005",
+        "clause_id": "PGE-03"
+      },
+      "to": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-04"
+      },
+      "interface": "governance/badge-state-axis",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-005",
+        "clause_id": "PGE-07"
+      },
+      "to": {
+        "document_id": "STD-PG-006",
+        "clause_id": "PGD-04"
+      },
+      "interface": "governance/full-translation-correspondence",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-005",
+        "clause_id": "PGE-08"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-03"
+      },
+      "interface": "governance/reader-entry-check-identity",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-006",
+        "clause_id": "PGD-04"
+      },
+      "to": {
+        "document_id": "STD-PG-001",
+        "clause_id": "PGF-03"
+      },
+      "interface": "governance/translation-stable-clause-identity",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-006",
+        "clause_id": "PGD-06"
+      },
+      "to": {
+        "document_id": "STD-PG-005",
+        "clause_id": "PGE-04"
+      },
+      "interface": "governance/translated-relative-link-resolution",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-007",
+        "clause_id": "PGW-06"
+      },
+      "to": {
+        "document_id": "STD-PG-019",
+        "clause_id": "PGX-01"
+      },
+      "interface": "governance/unfinished-content-retention",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-008",
+        "clause_id": "PGB-02"
+      },
+      "to": {
+        "document_id": "STD-PG-007",
+        "clause_id": "PGW-06"
+      },
+      "interface": "governance/integration-workspace-protection",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-009",
+        "clause_id": "PGC-01"
+      },
+      "to": {
+        "document_id": "STD-PG-003",
+        "clause_id": "PGT-05"
+      },
+      "interface": "governance/change-consumer-impact",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-009",
+        "clause_id": "PGC-03"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-05"
+      },
+      "interface": "governance/review-original-observation",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-009",
+        "clause_id": "PGC-05"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-03"
+      },
+      "interface": "governance/final-integration-object",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-009",
+        "clause_id": "PGC-06"
+      },
+      "to": {
+        "document_id": "STD-PG-008",
+        "clause_id": "PGB-09"
+      },
+      "interface": "governance/shared-git-revert",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-010",
+        "clause_id": "PGK-03"
+      },
+      "to": {
+        "document_id": "STD-PG-003",
+        "clause_id": "PGT-05"
+      },
+      "interface": "governance/milestone-necessary-impact",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-05"
+      },
+      "to": {
+        "document_id": "STD-PG-019",
+        "clause_id": "PGX-06"
+      },
+      "interface": "governance/original-event-preservation",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-06"
+      },
+      "to": {
+        "document_id": "STD-L3-001",
+        "clause_id": "CE-19"
+      },
+      "interface": "governance/affected-check-selection",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-012",
+        "clause_id": "PGS-03"
+      },
+      "to": {
+        "document_id": "STD-PG-013",
+        "clause_id": "PGP-02"
+      },
+      "interface": "governance/secret-configuration-boundary",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-012",
+        "clause_id": "PGS-05"
+      },
+      "to": {
+        "document_id": "STD-PG-019",
+        "clause_id": "PGX-04"
+      },
+      "interface": "governance/reproducible-cache-reclaim",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-012",
+        "clause_id": "PGS-04"
+      },
+      "to": {
+        "document_id": "STD-PG-016",
+        "clause_id": "PGU-05"
+      },
+      "interface": "governance/dependency-upgrade-data-rollback",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-013",
+        "clause_id": "PGP-03"
+      },
+      "to": {
+        "document_id": "STD-L1-001",
+        "clause_id": "GG-04"
+      },
+      "interface": "governance/actual-authorization-boundary",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-014",
+        "clause_id": "PGL-02"
+      },
+      "to": {
+        "document_id": "STD-L3-001",
+        "clause_id": "CE-17"
+      },
+      "interface": "governance/third-party-material-use",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-015",
+        "clause_id": "PGV-02"
+      },
+      "to": {
+        "document_id": "STD-PG-014",
+        "clause_id": "PGL-03"
+      },
+      "interface": "governance/release-license-scope",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-015",
+        "clause_id": "PGV-02"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-04"
+      },
+      "interface": "governance/release-required-result-state",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-015",
+        "clause_id": "PGV-03"
+      },
+      "to": {
+        "document_id": "STD-PG-008",
+        "clause_id": "PGB-09"
+      },
+      "interface": "governance/git-tag-peeled-source",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-015",
+        "clause_id": "PGV-06"
+      },
+      "to": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-01"
+      },
+      "interface": "governance/release-versus-project-adoption",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-016",
+        "clause_id": "PGU-01"
+      },
+      "to": {
+        "document_id": "STD-L3-001",
+        "clause_id": "CE-14"
+      },
+      "interface": "governance/actual-environment-isolation",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-017",
+        "clause_id": "PGM-02"
+      },
+      "to": {
+        "document_id": "STD-PG-010",
+        "clause_id": "PGK-01"
+      },
+      "interface": "governance/maintenance-issue-acceptance",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-017",
+        "clause_id": "PGM-03"
+      },
+      "to": {
+        "document_id": "STD-PG-015",
+        "clause_id": "PGV-02"
+      },
+      "interface": "governance/maintained-fix-release",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-017",
+        "clause_id": "PGM-06"
+      },
+      "to": {
+        "document_id": "STD-PG-018",
+        "clause_id": "PGA-01"
+      },
+      "interface": "governance/support-end-consumer-inventory",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-018",
+        "clause_id": "PGA-02"
+      },
+      "to": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-05"
+      },
+      "interface": "governance/consumer-standard-upgrade",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-018",
+        "clause_id": "PGA-05"
+      },
+      "to": {
+        "document_id": "STD-PG-019",
+        "clause_id": "PGX-01"
+      },
+      "interface": "governance/retirement-retention-classification",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-018",
+        "clause_id": "PGA-06"
+      },
+      "to": {
+        "document_id": "STD-PG-011",
+        "clause_id": "PGQ-04"
+      },
+      "interface": "governance/retirement-required-state",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-019",
+        "clause_id": "PGX-04"
+      },
+      "to": {
+        "document_id": "STD-PG-013",
+        "clause_id": "PGP-03"
+      },
+      "interface": "governance/reclaim-actual-scope",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-019",
+        "clause_id": "PGX-06"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-05"
+      },
+      "interface": "governance/event-identity-and-evidence-layer",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-01"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-01"
+      },
+      "interface": "governance/exact-standard-selection",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-02"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-02"
+      },
+      "interface": "governance/applicability-required-closure",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-03"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-03"
+      },
+      "interface": "governance/implementation-parameters-and-target",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-05"
+      },
+      "to": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-07"
+      },
+      "interface": "governance/explicit-upgrade-and-exit",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-020",
+        "clause_id": "PGN-06"
+      },
+      "to": {
+        "document_id": "STD-PG-018",
+        "clause_id": "PGA-01"
+      },
+      "interface": "governance/withdrawal-consumer-effects",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-01"
+      },
+      "to": {
+        "document_id": "STD-L1-001",
+        "clause_id": "GG-05"
+      },
+      "interface": "adoption/four-independent-lifecycle-axes",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-L6-001",
+        "clause_id": "ADP-05"
+      },
+      "to": {
+        "document_id": "STD-L1-001",
+        "clause_id": "GG-05"
+      },
+      "interface": "adoption/four-independent-lifecycle-axes",
+      "kind": "required-consumption"
+    },
+    {
+      "from": {
+        "document_id": "STD-PG-013",
+        "clause_id": "PGP-04"
+      },
+      "to": {
+        "document_id": "STD-L4-SECURITY-001",
+        "clause_id": "§03"
+      },
+      "interface": "governance/threat-control-assumption",
+      "kind": "required-consumption"
+    }
+  ],
+  "implementation": {
+    "status": "not-run",
+    "identity": "SummerReply v1.0.0 的源码、检查与发行清单",
+    "environment": "Python 3.12 / Node 22；浏览器验证与真实 GitHub 平台分别运行",
+    "scope": "仓库、协作、文档、源码组织与完整离线视觉小说发行的复验入口。"
+  }
+}
