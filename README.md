@@ -5,16 +5,16 @@
 ![海风电台与三位角色的《夏日回信》游戏封面](art/title.webp)
 
 [![Software: Apache-2.0](https://img.shields.io/badge/Software-Apache--2.0-blue)](LICENSE-SCOPE.md)
-[![Version: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-blue)](CHANGELOG.md)
+[![Version: v1.0.1](https://img.shields.io/badge/Version-v1.0.1-blue)](CHANGELOG.md)
 [![Platform: Web](https://img.shields.io/badge/Platform-Web-2ea44f)](docs/USER-GUIDE.md)
 
 《夏日回信》是一部中文恋爱视觉小说。海风电台 FM 97.3 停播前的七天，你在栖夏镇与 18 位 AI 娘相遇、选择并收集 36 个个人结局与一个群像番外。固定剧情、配音、原声及夜话开场可以离线游玩；自由夜话可选本机模型或兼容接口。
 
-企划与制作：**匀跃 Ranzevor**。版本：**v1.0.0**；维护状态：活跃。作品为中文；程序开源，作品素材按各自许可分发。
+企划与制作：**匀跃 Ranzevor**。版本：**v1.0.1**；维护状态：活跃。作品为中文；程序开源，作品素材按各自许可分发。
 
 ## 开始游玩
 
-1. 从 [GitHub Releases](https://github.com/ranzevor/SummerReply/releases) 下载 `SummerReply-v1.0.0.zip`。
+1. 从 [GitHub Releases](https://github.com/ranzevor/SummerReply/releases) 下载 `SummerReply-v1.0.1.zip`。
 2. 解压整个目录，双击其中的 `index.html`。能看到海风电台主菜单并开始剧情，即完成基础启动。
 3. 需要本机模型或可选语音服务时，参考[游玩指南](docs/USER-GUIDE.md)，在解压目录执行 `python Radio.py`。
 

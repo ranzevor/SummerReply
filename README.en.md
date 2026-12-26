@@ -5,16 +5,16 @@
 ![Summer Reply cover with the coastal radio station and three characters](art/title.webp)
 
 [![Software: Apache-2.0](https://img.shields.io/badge/Software-Apache--2.0-blue)](LICENSE-SCOPE.md)
-[![Version: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-blue)](CHANGELOG.md)
+[![Version: v1.0.1](https://img.shields.io/badge/Version-v1.0.1-blue)](CHANGELOG.md)
 [![Platform: Web](https://img.shields.io/badge/Platform-Web-2ea44f)](docs/USER-GUIDE.md)
 
 Summer Reply is a Chinese romance visual novel. During the seven days before FM 97.3 goes off the air, meet 18 AI girls in Qixia Town and discover 36 individual endings plus an ensemble bonus story. The fixed story, voice recordings, soundtrack and opening lines of night conversations work offline. Free-form conversations can use a local model or a compatible API.
 
-Created by **匀跃 Ranzevor**. Version: **v1.0.0**; active maintenance. The game is in Chinese. The program is open source; creative materials have separate licenses.
+Created by **匀跃 Ranzevor**. Version: **v1.0.1**; active maintenance. The game is in Chinese. The program is open source; creative materials have separate licenses.
 
 ## Play
 
-1. Download `SummerReply-v1.0.0.zip` from [GitHub Releases](https://github.com/ranzevor/SummerReply/releases).
+1. Download `SummerReply-v1.0.1.zip` from [GitHub Releases](https://github.com/ranzevor/SummerReply/releases).
 2. Extract the entire folder and open `index.html`. The FM 97.3 main menu and startable story are the basic startup result.
 3. For optional local models or voice services, run `python Radio.py` from the extracted directory; see the [player guide](docs/USER-GUIDE.md) (Chinese only).
 

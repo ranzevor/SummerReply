@@ -65,7 +65,7 @@ const renderer = new commonmark.HtmlRenderer();
         assert.ok(result.contentWidth <= result.viewport + 1, JSON.stringify(result));
         assert.deepEqual(result.badges, [
           'Software: Apache-2.0',
-          'Version: v1.0.0',
+          'Version: v1.0.1',
           'Platform: Web',
         ]);
         if (evidence) {

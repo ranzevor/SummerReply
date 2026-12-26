@@ -19,8 +19,8 @@
       "id": "version",
       "kind": "version",
       "object": "Version",
-      "claim": "v1.0.0",
-      "url": "https://img.shields.io/badge/Version-v1.0.0-blue",
+      "claim": "v1.0.1",
+      "url": "https://img.shields.io/badge/Version-v1.0.1-blue",
       "color": "blue",
       "target": "CHANGELOG.md",
       "evidence": {
@@ -51,12 +51,12 @@
   "languages": {
     "zh-Hans": {
       "path": "README.md",
-      "sha256": "cc09dba86d481dd578143a60ca87e30d801800a521c7ced46dc0bbce688dec2b",
+      "sha256": "a8a84d0c23bed695ba533f4deda9f940ea2344a4f1de752de396463382893f7a",
       "authority": true
     },
     "en": {
       "path": "README.en.md",
-      "sha256": "7baef560c18df8b2e9040864700a7f280d3b639be64b3a5fa5ec2eeda3cc4a24",
+      "sha256": "f60acc04576d6c71d4118c396d21592d5395edd9c010cdf3c934b0d4596e6c18",
       "authority": false,
       "coverage": "full-entry"
     }

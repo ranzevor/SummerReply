@@ -4,7 +4,7 @@ Copyright 2026 匀跃 Ranzevor
 本项目自有软件使用 Apache License, Version 2.0。
 许可证完整正文：LICENSES/Apache-2.0.txt。
 
-本文件标识 v1.0.0 的材料许可分配：
+本文件标识 v1.0.1 的材料许可分配：
 
 1. 自有游戏逻辑、界面程序、Python 服务、构建测试脚本和工程配置：
    Apache-2.0。剧情及素材内容不因嵌入程序而改换许可。

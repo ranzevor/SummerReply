@@ -16,13 +16,13 @@ const arg = (name, fallback) =>
     ? process.argv[process.argv.indexOf('--' + name) + 1]
     : fallback;
 const root = fs.realpathSync(arg('root', process.cwd()));
-const zip = fs.realpathSync(arg('zip', path.join(root, '..', 'SummerReply-v1.0.0.zip')));
+const zip = fs.realpathSync(arg('zip', path.join(root, '..', 'SummerReply-v1.0.1.zip')));
 const engine = arg('engine', 'chromium');
 const browserType = { chromium, firefox, webkit }[engine];
 if (!browserType) throw new Error('Unknown browser engine: ' + engine);
 const chrome = engine === 'chromium' ? arg('chrome', process.env.CHROME) : undefined;
 const reportPath = arg('report', '');
-const releaseName = 'SummerReply-v1.0.0.zip';
+const releaseName = 'SummerReply-v1.0.1.zip';
 const storageKey = 'summer-reply-fm973-v2-auto';
 const contentTypes = new Map([
   ['.html', 'text/html; charset=utf-8'],

@@ -42,7 +42,7 @@ python -X utf8 -B checks/build-release.py
 
 ```sh
 npx playwright install chromium firefox webkit
-npm run test:browser -- --root . --zip ../SummerReply-v1.0.0.zip --report ../browser-report.json
+npm run test:browser -- --root . --zip ../SummerReply-v1.0.1.zip --report ../browser-report.json
 npm run test:browser -- --engine firefox --root . --report ../browser-firefox.json
 npm run test:browser -- --engine webkit --root . --report ../browser-webkit.json
 ```
