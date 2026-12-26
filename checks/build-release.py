@@ -11,7 +11,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "FILE-MANIFEST.json"
 ALLOWLIST = "checks/release-files.txt"
-VERSION = "v1.0.0"
+VERSION = "v1.0.1"
 ARCHIVE = f"SummerReply-{VERSION}.zip"
 
 

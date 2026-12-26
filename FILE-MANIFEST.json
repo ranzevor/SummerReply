@@ -1,6 +1,6 @@
 {
   "manifest_excludes_itself": true,
-  "release": "v1.0.0",
+  "release": "v1.0.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -64,8 +64,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 432,
-      "sha256": "d2fde26d38ecb0129e3afef1b76035d99829ff0250ee6efda05c84862fc9d7dc"
+      "bytes": 618,
+      "sha256": "edaf401df80006c9d483a4a3e19378103b7f93c0915d71edca8b937695f29245"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -85,12 +85,12 @@
     {
       "path": "LICENSE",
       "bytes": 1010,
-      "sha256": "8d4da7d9405d23b2894d74c26af7f62898f8b4e50a0ffba9dd854263d5e92b55"
+      "sha256": "6afb59bdd4fe202e4159c9f9e76e2adeafa0b2e7f1e1424dc107e67b4838e704"
     },
     {
       "path": "LICENSE-SCOPE.md",
       "bytes": 2165,
-      "sha256": "6f120ca079130cbd4c42343eb28e7a9a4ab9b8dbe196682dfd1881b246277392"
+      "sha256": "639007f9296a761f40b9bdad79f8007ae6e3d4cb016cabcd0906b434039b8511"
     },
     {
       "path": "LICENSES/Apache-2.0.txt",
@@ -115,17 +115,17 @@
     {
       "path": "README.en.md",
       "bytes": 2679,
-      "sha256": "7baef560c18df8b2e9040864700a7f280d3b639be64b3a5fa5ec2eeda3cc4a24"
+      "sha256": "f60acc04576d6c71d4118c396d21592d5395edd9c010cdf3c934b0d4596e6c18"
     },
     {
       "path": "README.md",
       "bytes": 2283,
-      "sha256": "cc09dba86d481dd578143a60ca87e30d801800a521c7ced46dc0bbce688dec2b"
+      "sha256": "a8a84d0c23bed695ba533f4deda9f940ea2344a4f1de752de396463382893f7a"
     },
     {
       "path": "RELEASE-NOTES.md",
-      "bytes": 946,
-      "sha256": "cafdf6b7b88cdc077f3ff3a2c4d1d73a82d65cff493cffeaf1b3bd7e290b1346"
+      "bytes": 530,
+      "sha256": "da6d48fd7ecab5e500ca91757e8c01c3b01ed6c052035582a2680ed353ec2637"
     },
     {
       "path": "Radio.py",
@@ -135,7 +135,7 @@
     {
       "path": "SECURITY.md",
       "bytes": 370,
-      "sha256": "ec427e1f90dea630395be8b0b9f4f08ceb6a9001dd13b0648737e84091d49516"
+      "sha256": "94a7ce65c10cc6386c5f81e5e7b93b9203ff89e7fda255c7d2ba204d13d250bc"
     },
     {
       "path": "START.txt",
@@ -770,12 +770,12 @@
     {
       "path": "checks/build-release.py",
       "bytes": 4710,
-      "sha256": "8048db162456315aa2c8ef1609cebba356e4e0942bc332ab60253d439c206b75"
+      "sha256": "0ef87fa9b543cd40027fe50ea65460ae761c36e44290d124b040e74c84d9faf4"
     },
     {
       "path": "checks/check-browser.cjs",
       "bytes": 20260,
-      "sha256": "59c86df9f955324f78df6e701f02c3b80b271c943bdf57658537c186be0c99cb"
+      "sha256": "ad0933a8c302903a0791e67a06b3e9c9732f2c092d397ca2a9a55ce74176d993"
     },
     {
       "path": "checks/check-feiyu.py",
@@ -795,7 +795,7 @@
     {
       "path": "checks/check-readme.cjs",
       "bytes": 3559,
-      "sha256": "37a88d74a27df14bb44d252f9b17ccedbe359e9912ba5f42bd2c876243920eb3"
+      "sha256": "332b03e7299cc77835adcca898da7ce9c6fcda738e098b3d06c7efb7ce28064c"
     },
     {
       "path": "checks/check-release.py",
@@ -820,7 +820,7 @@
     {
       "path": "checks/repository-preflight.json",
       "bytes": 1131,
-      "sha256": "949e4258b9bcef29177ae4a64f5da1650489300295b2450339176a6e642e990c"
+      "sha256": "0f282f6d2c367fa3d2a10b62c3d94d21eca6455061abfff9bad1f946cc924c9c"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -830,7 +830,7 @@
     {
       "path": "docs/DEVELOPMENT.md",
       "bytes": 4011,
-      "sha256": "8b11f40f03c5c9825f1e52d5fe7b6373e2bdd4f107c8d6d2fe27b6a3e03963f0"
+      "sha256": "77176b811dcd387093833e57b0bb0ce5ff25278ca33865c6318aa3308075baec"
     },
     {
       "path": "docs/RELEASE.md",
@@ -840,17 +840,17 @@
     {
       "path": "docs/REQUIREMENTS.md",
       "bytes": 3077,
-      "sha256": "9751de142e997e161483beef710020af0eadd7f452b49f4cbdad6699d248db3f"
+      "sha256": "657f476b5bd9e56d28be95e81d90ed0db642b552a72c91d9c6a7afa7aef7cdc3"
     },
     {
       "path": "docs/SECURITY-ARCHITECTURE.md",
       "bytes": 1930,
-      "sha256": "33301d09e679a623dd15c8752e656416964b4084c0e9544903b7c17cc3de6979"
+      "sha256": "c4f143a84e25629aecdf04a0251d26bf993b967a248a28fa161fffd6f47b9095"
     },
     {
       "path": "docs/USER-GUIDE.md",
       "bytes": 3607,
-      "sha256": "6e79c86cd2fae7e6a22df81b53e8847946b421b28076f532f993234e84fb1a6b"
+      "sha256": "4b6e3744602d0036e21f4295366dbd66a703426a71dce628a64c424795f53a32"
     },
     {
       "path": "engine/Kokoro.txt",
@@ -1199,13 +1199,13 @@
     },
     {
       "path": "governance/adoption.json",
-      "bytes": 179152,
-      "sha256": "957e9e31fdff5b3f4ae4b8d482881e8a6ac916faef4912dccfde0c937b5dbf01"
+      "bytes": 179182,
+      "sha256": "533d578bc9749edea403ca8af4dc32c91d35603ba131c0d66d8387d66ab284ec"
     },
     {
       "path": "governance/components.json",
       "bytes": 5008,
-      "sha256": "249d73365910cee7802344c0df270c79765ff1c1889cf1f38401572de0d704d3"
+      "sha256": "c11639d0d38079b1e30cdc5e24a73cc91f4062e519218d1e87a37079b35e8f40"
     },
     {
       "path": "governance/dependency-review.json",
@@ -1220,12 +1220,12 @@
     {
       "path": "governance/readme-contract.json",
       "bytes": 1645,
-      "sha256": "a342bd9207d100533be13f541dcaaaa1f7f34a60d11a55032d047c38e7791466"
+      "sha256": "b6bad0b6a54311a76f1339d44d2a9a10d1380efb03c1f08120a959cff46522dd"
     },
     {
       "path": "index.html",
       "bytes": 3625,
-      "sha256": "d4a0dd56816d615eb367bf377ca2ffa260ccfb0d463225955bebd4a219dcba41"
+      "sha256": "93a9a26dde7c4ca4cb6c1cf2506e531a0a6e0be691239412a20e45a4ccd30de7"
     },
     {
       "path": "music/after.mp3",
@@ -1260,17 +1260,17 @@
     {
       "path": "package-lock.json",
       "bytes": 2325,
-      "sha256": "fe3fb96b219aac36f9e4bae22343f175cd6f3dae90fa7bd764e14382031c8d56"
+      "sha256": "d1971ba5dc608fc14e51adb975b3643451202aa27c401ca945493e21f6dc587e"
     },
     {
       "path": "package.json",
       "bytes": 835,
-      "sha256": "c14cbbb87cf24edc354bca3c9989a6374e0375cbc12fac015f710c3dfcc9749e"
+      "sha256": "313dc7eb2187d5ae1961d01487e571c80fa1edccba8e2d6322670ddd83edfd56"
     },
     {
       "path": "project.json",
       "bytes": 379,
-      "sha256": "f5f9944dd42201b64143173a5e3aff96902d3ccf75ef8bad57b06869b68a698b"
+      "sha256": "594ce9f74431c7d7adb70fe3ea1f997446b941fd53cf985bd60c545cfd909097"
     },
     {
       "path": "pyproject.toml",
@@ -1320,7 +1320,7 @@
     {
       "path": "src/game/game.js",
       "bytes": 53857,
-      "sha256": "af8c04e4bc562bd63b8f319b67ee6c1f64009d403f681f0b5bf219b0a7359364"
+      "sha256": "9352a1fc71dce37c5e763e57eee1ce163db97c7e5e881fbe527d3ce73e733620"
     },
     {
       "path": "src/game/jukebox.js",
@@ -1355,7 +1355,7 @@
     {
       "path": "src/game/studio.js",
       "bytes": 10663,
-      "sha256": "65710fa29cd8eb0c6f460a8d4be28e2b9b127ed70bef622cb8abac3ae817ee6e"
+      "sha256": "10b4099fbd6dbf7bea0dd5f23af69f1385f1c168b17c1942c403486ae769d041"
     },
     {
       "path": "src/local/__init__.py",
@@ -2649,13 +2649,13 @@
     },
     {
       "path": "voices/0252.mp3",
-      "bytes": 16364,
-      "sha256": "a5df4cfeabc3973f2b17977320b0971f23735d429cea6330a0ddf52b9a1a804c"
+      "bytes": 36524,
+      "sha256": "1bb065ec010ea8ba22c33be8d76f2d3bfd57afc24b634b6f435630af9eb13121"
     },
     {
       "path": "voices/0253.mp3",
-      "bytes": 8924,
-      "sha256": "44d73b63d6be73ce2274a041cd463cad9cd0bf394d212337956e8e463dc470fd"
+      "bytes": 16940,
+      "sha256": "976fe4ff7628e8609408268b4316183e530c0652394ce316c272aea5770ce48b"
     },
     {
       "path": "voices/0254.mp3",
@@ -2674,8 +2674,8 @@
     },
     {
       "path": "voices/0257.mp3",
-      "bytes": 48044,
-      "sha256": "592a379d3f6a5d36d5211136f5a92e722b92763fe72db1cb64cecc9b2e0911e0"
+      "bytes": 72620,
+      "sha256": "1de14e9b3f138da7530f129040e975f13f4eda8fb1373841efa336790e89c27b"
     },
     {
       "path": "voices/0258.mp3",
@@ -2729,8 +2729,8 @@
     },
     {
       "path": "voices/0268.mp3",
-      "bytes": 26204,
-      "sha256": "48bdca45debeb728b4d136eed97e3fbd7e35d18cf28a2f7ee25247fe2f9a4414"
+      "bytes": 44972,
+      "sha256": "131a473df6ce60fb93e6afb9835fedfa6f6309fd6e3733213a212a99e8476fcb"
     },
     {
       "path": "voices/0269.mp3",
@@ -3319,8 +3319,8 @@
     },
     {
       "path": "voices/0386.mp3",
-      "bytes": 24044,
-      "sha256": "62bb0fbf91883f9413f51599c8f8a64d2e23920a7a42b7f4d4df93cfc6bf2ea8"
+      "bytes": 34988,
+      "sha256": "8c9e657adc78ceeee9cd7ec72ddddd9e463933ca1c5e4370b3532b3498df347a"
     },
     {
       "path": "voices/0387.mp3",
@@ -3334,8 +3334,8 @@
     },
     {
       "path": "voices/0389.mp3",
-      "bytes": 55484,
-      "sha256": "ec7c3def3d1ab409c70e040f1442fffd6df6a0f1238ec4b2d0aa6f37b7bba350"
+      "bytes": 69548,
+      "sha256": "da3741187db6540b64de5cc82923e52eef36a953507a68f9ce6efb2f6dc68fc0"
     },
     {
       "path": "voices/0390.mp3",
@@ -3349,8 +3349,8 @@
     },
     {
       "path": "voices/0392.mp3",
-      "bytes": 43724,
-      "sha256": "daebe664488db77fab79ba646a2b52d69a375c393961e36355189048a59bb88b"
+      "bytes": 86828,
+      "sha256": "10bd2ca372842f67c0ce88913e8f52f9e8349f66b361f16dac3ddd0366f19593"
     },
     {
       "path": "voices/0393.mp3",
@@ -3414,8 +3414,8 @@
     },
     {
       "path": "voices/0405.mp3",
-      "bytes": 41564,
-      "sha256": "2088d09470224a1ca55d6968ccbd1a8103d38058e8798465ec863b9067807ede"
+      "bytes": 66476,
+      "sha256": "6b492e82d6fbdeb97b899a608a975ee04677afa48bd4a44bc5d25e59e33a3ca8"
     },
     {
       "path": "voices/0406.mp3",
@@ -4069,8 +4069,8 @@
     },
     {
       "path": "voices/0536.mp3",
-      "bytes": 69644,
-      "sha256": "ecd4943b1db3f4ed58ddcddb050519181dd1d5964cf140604ede7be90759ac68"
+      "bytes": 114860,
+      "sha256": "bc9a95d2a99d1f98887f5bae05d8f2a06bfabd0d1df164008145ef07ad84dfea"
     },
     {
       "path": "voices/0537.mp3",
@@ -4094,8 +4094,8 @@
     },
     {
       "path": "voices/0541.mp3",
-      "bytes": 44444,
-      "sha256": "563d1b531b93e6c8bb1316e096acb06104c765801d24e617605832a6206ba54e"
+      "bytes": 88364,
+      "sha256": "603282a793e8314c424b3b2e680a22d94a113dd44c649f6e07fb6c650085fe9f"
     },
     {
       "path": "voices/0542.mp3",

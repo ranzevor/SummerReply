@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "id": "summer-reply-v1-0-0",
+  "id": "summer-reply-v1-0-1",
   "example_only": false,
   "operation_authorized": false,
   "project": {
@@ -1100,7 +1100,7 @@
         {
           "id": "check-pgb-01",
           "evidence_level": "semantic-review",
-          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.1; git rev-parse HEAD v1.0.1^{}",
           "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
           "actual": null,
           "status": "not-run",
@@ -1117,7 +1117,7 @@
         {
           "id": "check-pgb-02",
           "evidence_level": "semantic-review",
-          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.1; git rev-parse HEAD v1.0.1^{}",
           "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
           "actual": null,
           "status": "not-run",
@@ -1134,7 +1134,7 @@
         {
           "id": "check-pgb-03",
           "evidence_level": "semantic-review",
-          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.1; git rev-parse HEAD v1.0.1^{}",
           "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
           "actual": null,
           "status": "not-run",
@@ -1151,7 +1151,7 @@
         {
           "id": "check-pgb-08",
           "evidence_level": "semantic-review",
-          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.1; git rev-parse HEAD v1.0.1^{}",
           "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
           "actual": null,
           "status": "not-run",
@@ -1168,7 +1168,7 @@
         {
           "id": "check-pgb-09",
           "evidence_level": "semantic-review",
-          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.1; git rev-parse HEAD v1.0.1^{}",
           "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
           "actual": null,
           "status": "not-run",
@@ -1185,7 +1185,7 @@
         {
           "id": "check-pgb-11",
           "evidence_level": "semantic-review",
-          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.0; git rev-parse HEAD v1.0.0^{}",
+          "command": "git ls-remote origin refs/heads/main refs/tags/v1.0.1; git rev-parse HEAD v1.0.1^{}",
           "expected": "远端分支和剥离标签指向当前准确源码；重试前读回。",
           "actual": null,
           "status": "not-run",
@@ -1878,7 +1878,7 @@
       "document_id": "STD-PG-015",
       "clause_id": "PGV-01",
       "applicability": "applicable",
-      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "reason": "正式发行以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
       "checks": [
         {
           "id": "check-pgv-01",
@@ -1895,7 +1895,7 @@
       "document_id": "STD-PG-015",
       "clause_id": "PGV-02",
       "applicability": "applicable",
-      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "reason": "正式发行以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
       "checks": [
         {
           "id": "check-pgv-02",
@@ -1912,7 +1912,7 @@
       "document_id": "STD-PG-015",
       "clause_id": "PGV-03",
       "applicability": "applicable",
-      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "reason": "正式发行以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
       "checks": [
         {
           "id": "check-pgv-03",
@@ -1929,7 +1929,7 @@
       "document_id": "STD-PG-015",
       "clause_id": "PGV-04",
       "applicability": "applicable",
-      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "reason": "正式发行以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
       "checks": [
         {
           "id": "check-pgv-04",
@@ -1946,7 +1946,7 @@
       "document_id": "STD-PG-015",
       "clause_id": "PGV-05",
       "applicability": "applicable",
-      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "reason": "正式发行以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
       "checks": [
         {
           "id": "check-pgv-05",
@@ -1963,7 +1963,7 @@
       "document_id": "STD-PG-015",
       "clause_id": "PGV-06",
       "applicability": "applicable",
-      "reason": "v1.0.0 以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
+      "reason": "正式发行以附注标签、准确清单和公开发行入口分发；版本与存档兼容性见维护与发行指南。",
       "checks": [
         {
           "id": "check-pgv-06",
@@ -5042,7 +5042,7 @@
   ],
   "implementation": {
     "status": "not-run",
-    "identity": "SummerReply v1.0.0 的源码、检查与发行清单",
+    "identity": "SummerReply v1.0.1 的源码、检查与发行清单",
     "environment": "Python 3.12 / Node 22；浏览器验证与真实 GitHub 平台分别运行",
     "scope": "仓库、协作、文档、源码组织与完整离线视觉小说发行的复验入口。"
   }

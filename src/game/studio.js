@@ -171,7 +171,7 @@ const studio = (() => {
     if (!c || !allowed(manual)) return;
     const number = serial,
       done = track();
-    const defaultUrl = 'voices/' + c.code + '.mp3?v=1.0.0';
+    const defaultUrl = 'voices/' + c.code + '.mp3?v=1.0.1';
     const hasOverride =
       !original && c.id === 0 && /^\d{4}$/.test(c.code) && window.feiyuClips?.includes(c.code);
     if (hasOverride) {

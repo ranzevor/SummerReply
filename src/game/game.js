@@ -80,7 +80,7 @@ function routeAssets(seed, steps = 8, branch = true) {
       l = lines[s.i];
     if (!l) break;
     const take = cue(l, s);
-    if (take) add('audio', 'voices/' + take.code + '.mp3?v=1.0.0');
+    if (take) add('audio', 'voices/' + take.code + '.mp3?v=1.0.1');
     add('image', art(bgKey(l.bg)));
     for (const id of l.who) {
       add('image', art('p' + id));
@@ -1393,7 +1393,7 @@ function credits() {
 
 async function showOfflineRelease(slot) {
   if (!slot || location.protocol === 'file:' || localRadio) return;
-  const file = 'SummerReply-v1.0.0.zip';
+  const file = 'SummerReply-v1.0.1.zip';
   try {
     const response = await fetch(file, { method: 'HEAD', cache: 'no-store' });
     const type = response.headers.get('content-type') || '';
